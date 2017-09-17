@@ -1,1 +1,1 @@
-Home
+**[About MiAIRR]**(https://github.com/airr-community/airr-standards/wiki)
