@@ -1,7 +1,7 @@
 
 ***
 
-<a href="https://github.com/airr-community/airr-standards/wiki"><b>HOME</b></a>
+<a href="https://github.com/airr-community/airr-standards/wiki"><h1>HOME</h1></a>
 ***
 
 [DOWNLOAD AIRR-NCBI TEMPLATES](https://github.com/airr-community/airr-standards/tree/master/NCBI%20Templates)
