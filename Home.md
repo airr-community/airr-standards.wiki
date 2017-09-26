@@ -1,4 +1,4 @@
-<img src="https://github.com/airr-community/airr-standards/blob/master/Images/miairr.png" alt="miairr" />
+<img src="https://github.com/airr-community/airr-standards/blob/master/Images/miairr_logo.png" alt="miairr" />
 
 ***
 
