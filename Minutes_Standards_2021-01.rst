@@ -37,7 +37,7 @@ Topics
    then maintain both for a while (until AIRR Standards v3.0?).
 *  We should focus on the work we have this year over new areas. The
    "new stuff" exceptions being hammering out `DataProcessing <https://github.com/airr-community/airr-standards/projects/8>`_,
-   `Repertoire Grouping <https://github.com/airr-community/airr-standards/projects/10>`
+   `Repertoire Grouping <https://github.com/airr-community/airr-standards/projects/10>`_
    and `Manifest <https://github.com/airr-community/airr-standards/projects/11>`_.
 *  Some discussion on `identifiers <https://github.com/airr-community/airr-standards/projects/13>`_;
    how to structure to source identifiers (repository, repertoire, etc)

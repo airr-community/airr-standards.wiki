@@ -29,8 +29,8 @@ Topics
    4. `Single Cell <https://github.com/airr-community/airr-standards/projects/2>`_ - `Christian`_
    5. `Receptors <https://github.com/airr-community/airr-standards/projects/9>`_ - `Christian`_
    6. `Data Processing <https://github.com/airr-community/airr-standards/projects/8>`_ - `Scott`_
-   7. `Python Package <https://github.com/airr-community/airr-standards/projects/6>`_ - `Scott`_, Francisco`_
-   8. `R Package <https://github.com/airr-community/airr-standards/projects/5>`_ - `Susanna`_, `Katharina`_, Ulrik`_
+   7. `Python Package <https://github.com/airr-community/airr-standards/projects/6>`_ - `Scott`_, `Francisco`_
+   8. `R Package <https://github.com/airr-community/airr-standards/projects/5>`_ - `Susanna`_, `Katharina`_, `Ulrik`_
    9. `Manifest <https://github.com/airr-community/airr-standards/projects/11>`_ - `Chaim`_
    10. `Lineage <https://github.com/airr-community/airr-standards/projects/1>`_ - `Chaim`_
    11. `Rearrangement <https://github.com/airr-community/airr-standards/projects/7>`_ - `Jason`_
