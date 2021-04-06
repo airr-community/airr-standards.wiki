@@ -1,5 +1,5 @@
 ----------------------
-Standards Call 01/2021
+Standards Call 2021-01
 ----------------------
 
 Meta
@@ -41,10 +41,21 @@ Topics
 *  Ask the Comms group if they can help with outreach.
 
 
-February 8, 2021
-================
+----------------------
+Standards Call 2021-02
+----------------------
 
-*  Previous Minutes: `Standards Call 01/2021`_
+Meta
+====
+
+*  Date: Mon, 2021-02-08
+*  Present: ...
+
+
+Topics
+======
+
+*  Previous Minutes: `Standards Call 2021-01`_
 *  There will be a follow-up/confirmation email for the mail list swap.
 *  We went through the outline for the manuscript and nailed down the
    topics to include. The target timeline for a completed manuscript is
@@ -56,8 +67,8 @@ February 8, 2021
 The project czar volunteers are:
 
 1. [ADC API](https://github.com/airr-community/airr-standards/projects/3)  - `@bcorrie`_
-2. [Germlines](https://github.com/airr-community/airr-standards/projects/14) - @bcorrie
-3. [Identifiers](https://github.com/airr-community/airr-standards/projects/13) - @bcorrie
+2. [Germlines](https://github.com/airr-community/airr-standards/projects/14) - `@bcorrie`_
+3. [Identifiers](https://github.com/airr-community/airr-standards/projects/13) - `@bcorrie`_
 4. [Single Cell](https://github.com/airr-community/airr-standards/projects/2) - @bussec
 5. [Receptors](https://github.com/airr-community/airr-standards/projects/9) - @bussec
 6. [Data Processing](https://github.com/airr-community/airr-standards/projects/8) - @schristley
@@ -73,8 +84,19 @@ The project czar volunteers are:
 First order of business is to claim open issues by assigning them to the correct project(s).
 
 
-March 8, 2021
-=============
+----------------------
+Standards Call 2021-03
+----------------------
+
+Meta
+====
+
+*  Date: Mon, 2021-03-08
+*  Present: ...
+
+
+Topics
+======
 
 *  We reviewed [project](https://github.com/airr-community/airr-standards/projects) status, particularly open pull requests.
 *  Status updates and action items are posted in the individual issues
@@ -87,4 +109,4 @@ March 8, 2021
 *  Some discussion on the relationship of the ADC API to schema objects.
    We need to work through the details of cross-references for queries.
 
-.. _`@bdcorrie`: https://github.com/bcorrie
+.. _`@bcorrie`: https://github.com/bcorrie
