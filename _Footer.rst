@@ -1,4 +1,4 @@
-(C) 2021 `AIRR Community`_
+Copyright (c) 2021 `AIRR Community`_
 
 .. image:: https://i.creativecommons.org/l/by/4.0/80x15.png
    :target: https://creativecommons.org/licenses/by/4.0/
