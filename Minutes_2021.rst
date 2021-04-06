@@ -12,9 +12,7 @@ Meta
 Topics
 ======
 
-*  Previous Minutes file-style: [[Minutes_Standards_2021-01]]
-*  Previous Minutes RST: `Standards Call 2021-01a`_
-*  Previous Minutes RST-Media: `Standards Call 2021-01b`_
+*  Previous Minutes RST: `Standards Call 2021-01`_
 *  There will be a follow-up/confirmation email for the mail list swap.
 *  We went through the outline for the manuscript and nailed down the
    topics to include. The target timeline for a completed manuscript is
@@ -25,8 +23,8 @@ Topics
 
 The project czar volunteers are:
 
-1. [ADC API](https://github.com/airr-community/airr-standards/projects/3)  - `@bcorrie`_
-2. [Germlines](https://github.com/airr-community/airr-standards/projects/14) - `@bcorrie`_
+1. `ADC API <https://github.com/airr-community/airr-standards/projects/3>`_  - `@bcorrie`_
+2. `Germlines <https://github.com/airr-community/airr-standards/projects/14>`_ - `@bcorrie`_
 3. [Identifiers](https://github.com/airr-community/airr-standards/projects/13) - `@bcorrie`_
 4. [Single Cell](https://github.com/airr-community/airr-standards/projects/2) - @bussec
 5. [Receptors](https://github.com/airr-community/airr-standards/projects/9) - @bussec
@@ -69,5 +67,4 @@ Topics
    We need to work through the details of cross-references for queries.
 
 .. _`@bcorrie`: https://github.com/bcorrie
-.. _`Standards Call 2021-01a`: Minutes_Standards_2021-01
-.. _`Standards Call 2021-01b`: [[Minutes_Standards_2021-01]]
+.. _`Standards Call 2021-01`: Minutes_Standards_2021-01
