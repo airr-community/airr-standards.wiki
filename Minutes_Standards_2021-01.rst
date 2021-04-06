@@ -1,4 +1,4 @@
-.. _`standards-call-2021-01`
+.. _standards-call-2021-01:
 
 ----------------------
 Standards Call 2021-01
