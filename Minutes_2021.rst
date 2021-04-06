@@ -1,5 +1,16 @@
-January 11, 2021
-================
+----------------------
+Standards Call 01/2021
+----------------------
+
+Meta
+====
+
+*  Date: Mon, 2021-01-11 18:00 UTC
+*  Present: ...
+
+
+Topics
+======
 
 *  Welcome Katharina Imkeller, Kira Neller, Nicole Knoetze, and Ulrik
    Stervbo!
@@ -33,6 +44,7 @@ January 11, 2021
 February 8, 2021
 ================
 
+*  Previous Minutes: `Standards Call 01/2021`_
 *  There will be a follow-up/confirmation email for the mail list swap.
 *  We went through the outline for the manuscript and nailed down the
    topics to include. The target timeline for a completed manuscript is
@@ -43,7 +55,7 @@ February 8, 2021
 
 The project czar volunteers are:
 
-1. [ADC API](https://github.com/airr-community/airr-standards/projects/3)  - @bcorrie
+1. [ADC API](https://github.com/airr-community/airr-standards/projects/3)  - `@bcorrie`_
 2. [Germlines](https://github.com/airr-community/airr-standards/projects/14) - @bcorrie
 3. [Identifiers](https://github.com/airr-community/airr-standards/projects/13) - @bcorrie
 4. [Single Cell](https://github.com/airr-community/airr-standards/projects/2) - @bussec
@@ -74,3 +86,5 @@ March 8, 2021
    DataProcessing.
 *  Some discussion on the relationship of the ADC API to schema objects.
    We need to work through the details of cross-references for queries.
+
+.. _`@bdcorrie`: https://github.com/bcorrie
