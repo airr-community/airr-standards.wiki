@@ -12,9 +12,9 @@ Meta
 Topics
 ======
 
-*  Previous Minutes file-style: [[Standards Call 2021-01|Minutes_Standards_2021 01]]
-*  Previous Minutes file-trunc: [[Standards Call 2021-01|Minutes_Standards_2021-01]]
-*  Previous Minutes RST: `Standards Call 2021-01`_ 
+*  Previous Minutes file-style: [[Minutes_Standards_2021-01]]
+*  Previous Minutes RST: `Standards Call 2021-01a`_
+*  Previous Minutes RST-Media: `Standards Call 2021-01b`_
 *  There will be a follow-up/confirmation email for the mail list swap.
 *  We went through the outline for the manuscript and nailed down the
    topics to include. The target timeline for a completed manuscript is
@@ -69,4 +69,5 @@ Topics
    We need to work through the details of cross-references for queries.
 
 .. _`@bcorrie`: https://github.com/bcorrie
-.. _`Standards Call 2021-01`: Minutes_Standards_2021-01
+.. _`Standards Call 2021-01a`: Minutes_Standards_2021-01
+.. _`Standards Call 2021-01b`: [[Minutes_Standards_2021-01]]
