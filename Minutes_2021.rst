@@ -12,8 +12,9 @@ Meta
 Topics
 ======
 
-*  Previous Minutes tag: :ref:`standards-call-2021-01`_
-*  Previous Minutes heading: :ref:`Standards Call 2021-01`_
+*  Previous Minutes file-style: [[Minutes_Standards_2021 01]]
+*  Previous Minutes file-trunc: [[Minutes_Standards_2021-01]]
+*  Previous Minutes file-full: [[Minutes_Standards_2021-01.rst]]
 *  There will be a follow-up/confirmation email for the mail list swap.
 *  We went through the outline for the manuscript and nailed down the
    topics to include. The target timeline for a completed manuscript is
