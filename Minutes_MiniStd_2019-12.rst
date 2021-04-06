@@ -109,7 +109,7 @@ New topics
    respective (potential) IDs ``cell_id`` and ``pair_id`` (see lengthy
    discussion in `#273`_). We agree that it would be important to
    include a representation of these objects in the schema and adapt the
-   API endpoints accordingly. Will follow up in `MiniStd Call 01/2020`_.
+   API endpoints accordingly. Will follow up in `MiniStd Call 2020-01`_.
 
 
 

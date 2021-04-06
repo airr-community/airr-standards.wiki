@@ -83,6 +83,7 @@ New topics
 .. ======================================================================
 
 .. _`#137`: https://github.com/airr-community/airr-standards/issues/137
+.. _`#260`: https://github.com/airr-community/airr-standards/issues/260
 .. _`#264`: https://github.com/airr-community/airr-standards/issues/264
 .. _`#265`: https://github.com/airr-community/airr-standards/issues/265
 

@@ -20,7 +20,7 @@ New Topics
 *  Results of OntoVoc Sprint 04/2020: The OntoVoc team had several
    in-depth discussions on how to make an ontology's concept IDs/IRIs
    interoperable between repositories. The suggested solution is the use
-   of `Compact URIs` ("CURIEs"), which look like ``NCBITAXON:9258``,
+   of `Compact URIs`_ ("CURIEs"), which look like ``NCBITAXON:9258``,
    where the prefix (before the colon) is the substitute for the longer
    and typically invariable part of a concept's IRI. This would also
    allow repositories to resolve to different IRIs, depending on the
