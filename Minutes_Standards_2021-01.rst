@@ -36,8 +36,13 @@ Topics
    introducing OpenAPI V3, AIRR Standards v2.0 deprecating OpenAPI V2,
    then maintain both for a while (until AIRR Standards v3.0?).
 *  We should focus on the work we have this year over new areas. The
-   "new stuff" exceptions being hammering out [DataProcessing](https://github.com/airr-community/airr-standards/projects/8), [Repertoire Grouping](https://github.com/airr-community/airr-standards/projects/10), and [Manifest](https://github.com/airr-community/airr-standards/projects/11).
-*  Some discussion on [identifiers](https://github.com/airr-community/airr-standards/projects/13); how to structure to source identifiers (repository, repertoire, etc) and when/if to use an official PID format.
-*  Think of v1.4 as v1.3 wishlist and push the v1.4 release out as soon as we can.
+   "new stuff" exceptions being hammering out `DataProcessing <https://github.com/airr-community/airr-standards/projects/8>`_,
+   `Repertoire Grouping <https://github.com/airr-community/airr-standards/projects/10>`
+   and `Manifest <https://github.com/airr-community/airr-standards/projects/11>`_.
+*  Some discussion on `identifiers <https://github.com/airr-community/airr-standards/projects/13>`_;
+   how to structure to source identifiers (repository, repertoire, etc)
+   and when/if to use an official PID format.
+*  Think of v1.4 as v1.3 wishlist and push the v1.4 release out as soon
+   as we can.
 *  We should tag issues/PRs with appropriate milestones and projects.
 *  Ask the Comms group if they can help with outreach.
