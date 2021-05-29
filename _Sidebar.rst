@@ -1,6 +1,12 @@
 Contents
 ========
 
+Agenda Next Call
+----------------
+
+*  `Standards Call 2021-06 <Minutes_Standards_2021-06>`_
+
+
 Minutes 2021
 ------------
 
