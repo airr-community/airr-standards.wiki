@@ -14,6 +14,7 @@ Agenda
 *  Move on with single-cell data representation (`#410`_)
 *  Draft repertoire grouping (`#533`_)
 *  Draft Germline schema (`#530`_)
+*  Bus protection status
 
 -------
 Minutes
