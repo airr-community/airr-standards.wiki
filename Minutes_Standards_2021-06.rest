@@ -11,7 +11,9 @@ Agenda
 *  How to continue with Travis (see `#484`_). Also: Can we reduce the
    resource usage of the R validation routines (currently take 10 min.
    and seems to download half of Bioconductor)...
-*  Move on with single-cell data representation (`#410`_) 
+*  Move on with single-cell data representation (`#410`_)
+*  Draft repertoire grouping (`#533`)
+*  Draft Germline schema (`#530`)
 
 -------
 Minutes
