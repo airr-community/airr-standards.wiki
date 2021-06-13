@@ -12,8 +12,8 @@ Agenda
    resource usage of the R validation routines (currently take 10 min.
    and seems to download half of Bioconductor)...
 *  Move on with single-cell data representation (`#410`_)
-*  Draft repertoire grouping (`#533`_)
-*  Draft Germline schema (`#530`_)
+*  Draft repertoire grouping (`https://github.com/airr-community/airr-standards/pull/533`_)
+*  Draft Germline schema (`https://github.com/airr-community/airr-standards/pull/530`_)
 
 -------
 Minutes
