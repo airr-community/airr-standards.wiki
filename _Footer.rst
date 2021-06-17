@@ -1,4 +1,4 @@
-Copyright (c) 2021 `AIRR Community`_
+Copyright (c) 2019-2021 `AIRR Community`_
 
 |cc-by-badge| This work is licensed under a `Creative Commons
 Attribution 4.0 International License`_.

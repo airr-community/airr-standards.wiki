@@ -16,6 +16,7 @@ Agenda
 *  Draft Germline schema (`#530`_)
 *  Bus protection status
 
+
 -------
 Minutes
 -------
@@ -24,8 +25,9 @@ Meta
 ====
 
 *  Date: Mon, 2021-06-14 18:00 UTC
-*  Present:
-*  Regrets:
+*  Present: Artur, Chaim, Christian, Felix, Francisco, Jason, Katharina,
+   Kenneth, Kira, Scott, Susanna, Ulrik
+*  Regrets: Brian
 
 
 Topics
