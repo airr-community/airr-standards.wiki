@@ -1,8 +1,8 @@
-.. _ministd-call-2021-xx:
+.. _standards-call-2021-xx:
 
-====================
-MiniStd Call 2021-xx
-====================
+======================
+Standards Call 2021-xx
+======================
 
 ------
 Agenda
