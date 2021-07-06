@@ -13,6 +13,12 @@ Agenda
    WGs also involved? (Current short list: MiAIRR, AIRR Data Format/
    Standard/Representation (?), AIRR Data Schema).
 *  Continue discussion regarding Travis (`#484`_) from `Call 2021-06`_.
+*  Continue discussion on single-cell representation (`#409`_). See
+   Christian's `comment with slide deck`_ that visualizes the options
+   discussed so far. The question on the table is whether we can agree
+   on Option 3 as the on-disk representation while keeping the Schema
+   and the API endpoints as they are.
+
 
 -------
 Minutes
@@ -36,3 +42,5 @@ Topics
 
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`comment with slide deck`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-874562821
