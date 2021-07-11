@@ -54,7 +54,12 @@ Topics
    AIRR Schema via PR `#530`_. Further thoughts on a general schema for
    germline information repos based on discussions within GLDB WG can
    be found in this `GDoc`_ and this `Miro`_ board.
-
+* Can the proposed `Person` object be an ORCID?
+* There are some compatibility breaks with PR `#502`_, but we should 
+  proceed with the merge. We will assess the naming and behavior
+  of the validation functions at a later date to ensure consistency
+  across the R and python libraries.
+* Brief discussion on `Manifest` and `DataFile`.
 
 .. _`here`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-864112963
 .. _`GDoc`: https://docs.google.com/document/d/1p51yxe6Zyueeu_B0WIEqhepXdSXMN0WuTgw_YuE87t4
@@ -68,3 +73,4 @@ Topics
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#530`: https://github.com/airr-community/airr-standards/pull/530
 .. _`#533`: https://github.com/airr-community/airr-standards/pull/533
+.. _`#502`: https://github.com/airr-community/airr-standards/pull/502
