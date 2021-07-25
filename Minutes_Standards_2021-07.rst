@@ -28,12 +28,39 @@ Meta
 ====
 
 *  Date: Mon, 2021-07-12 18:00 UTC
-*  Present:
-*  Regrets:
+*  Present: Felix, Francisco, Jason, Susanna, Ken, Kira, Chaim, Scott,
+   Ulrik, Christian, Brian, Lindsay
+*  Regrets: - 
 
 
 Topics
 ======
+
+*  WG products: There is general agreement to have fixed names, proposed
+   hierarchy and ownership (assumed in the case of ComRepo) as follows:
+
+   *  "AIRR Data Commons", "ADC" (owner: ComRepo)
+   *  "AIRR Standards" (owners: Std & ComRepo)
+
+      *  "AIRR Schema" (owners: Std & ComRepo)
+
+         *  "ADC API" (owner: ComRepo)
+         *  "AIRR Data Format" (owner: Std)
+         *  "MiAIRR" (owner: Std)
+
+   * *under discussion:* "AIRR TSV" and "AIRR Data Standard"
+
+*  Travis: Scott deactivated testing for branches, will resume
+   discussion in next call
+*  Single-cell representation: Longer discussion. There is no general
+   desire to get rid of a distinct representation of the `Cell` object.
+   Therefore this becomes a more general question about the relation
+   between the Schema and its representations. Started a discussing
+   whether "merged objects" (i.e., INNER JOINs of different objects)
+   should be allowed in general. This would require that EVERY property
+   within the Schema has a unique name (while this should be the case
+   in practice it is currently not enforced). Discussion continued on
+   Github see Christian's `comment with slide deck`_ as starting point.
 
 
 .. ======================================================================
