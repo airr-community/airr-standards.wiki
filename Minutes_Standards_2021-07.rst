@@ -58,9 +58,11 @@ Topics
    between the Schema and its representations. Started a discussing
    whether "merged objects" (i.e., INNER JOINs of different objects)
    should be allowed in general. This would require that EVERY property
-   within the Schema has a unique name (while this should be the case
-   in practice it is currently not enforced). Discussion continued on
-   Github see Christian's `comment with slide deck`_ as starting point.
+   within the Schema has a unique name. While this should be the case
+   in practice it is currently not enforced. This would also affect
+   custom fields, i.e., implementors should prefix their terms to avoid
+   collisions (also in the future). Will continue discussion on Github,
+   see Christian's `comment with slide deck`_ as starting point.
 
 
 .. ======================================================================
