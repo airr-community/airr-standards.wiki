@@ -10,10 +10,15 @@ Agenda
 
 *  Continue discussion on WG products from `Call 2021-07`_.
 *  Continue discussion regarding Travis (`#484`_) from `Call 2021-06`_.
-*  Continue discussion on single-cell representation (`#409`_). See
-   Christian's `comment with slide deck`_ for discussion since the last
-   call. Also continue discussion whether or not to allow "merged
-   objects" to be represented.
+*  Continue discussion on single-cell representation (`#409`_). Comments
+   since the last call `start here`_.
+*  JSON vs. YAML: We are using both formats for similar tasks. Can we
+   formalize our expectations whether one or both MUST/SHOULD/MAY (NOT)
+   be provided or accepted by tools?
+*  A growing number of tools is "AIRR compliant". Is this only support
+   for ``Rearrangement`` or also for ``Repertoire``?
+*  Current status of the discussion on ``Germline``/``Genotype``
+   representation in the Schema (`#530`_).
 
 
 -------
@@ -23,7 +28,7 @@ Minutes
 Meta
 ====
 
-*  Date: Mon, 2021-08-02 18:00 UTC
+*  Date: Mon, 2021-08-09 18:00 UTC
 *  Present:
 *  Regrets:
 
@@ -40,4 +45,5 @@ Topics
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
-.. _`comment with slide deck`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-874562821
+.. _`start here`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-893789702
+.. _`#530`: https://github.com/airr-community/airr-standards/issues/530
