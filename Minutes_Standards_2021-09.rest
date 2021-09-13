@@ -16,6 +16,7 @@ Agenda
 *  Current status of the discussion on ``Germline``/``Genotype``
    representation in the Schema (`#530`_).
 *  Review clonal abundance calculations (`#543`_) and revisit `_count` fields (`#161`_).
+*  AIRR-C Exec meeting on Sept. 16 with WG updates.
 
 -------
 Minutes
