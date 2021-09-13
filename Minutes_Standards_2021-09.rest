@@ -17,6 +17,7 @@ Agenda
    representation in the Schema (`#530`_).
 *  Review clonal abundance calculations (`#543`_) and revisit `_count` fields (`#161`_).
 *  AIRR-C Exec meeting on Sept. 16 with WG updates.
+*  DataProcessing sprint is done. Need to turn the discussion/results into action items and github issues.
 
 -------
 Minutes
