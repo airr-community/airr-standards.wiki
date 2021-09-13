@@ -36,6 +36,22 @@ Meta
 Topics
 ======
 
+* Review AIRR Glossary of terms and comment. See:
+
+  1. https://zenodo.org/record/5095381#.YT6UCp5Kjyo
+  2. https://docs.airr-community.org/en/stable/appendix/terms.html
+
+* We will attempt to reduce the runtime of Travis CI test first, then test GitHub Actions if that is insufficient.
+
+* `#409`
+
+  1. We can use `sample_processessing_id` for the library identifier.
+  2. We're good to proceed to experimental schema definition with these rules.
+  3. Discussion of `CellPropertyVector`.
+
+* Discussion of whether YAML or JSON should be the default for Repertoire and other non-TSV schema. To be continued...
+
+* September meeting we be moved off-cycle, 1 week later, to accommodate the US labor day holiday.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
