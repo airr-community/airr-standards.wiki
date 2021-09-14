@@ -8,16 +8,20 @@ Standards Call 2021-09
 Agenda
 ------
 
-*  Are the changes in `#541`_ sufficient to address the issues with Travis (`#484`_, `Call 2021-06`_)?
-*  Are there outstanding concerns with the single-cell representation (`#409`_)?
+*  Are the changes in `#541`_ sufficient to address the issues with
+   Travis (`#484`_, `Call 2021-06`_)?
+*  Are there outstanding concerns with the single-cell representation
+   (`#409`_)?
+*  Any input for AIRR-C ExCom meeting on 2021-09-16 with WG updates?
 *  JSON vs. YAML: Continue discussion from `Call 2021-08`_
 *  A growing number of tools are "AIRR compliant". Is this only support
    for ``Rearrangement`` or also for ``Repertoire``?
 *  Current status of the discussion on ``Germline``/``Genotype``
    representation in the Schema (`#530`_).
-*  Review clonal abundance calculations (`#543`_) and revisit `_count` fields (`#161`_).
-*  AIRR-C Exec meeting on Sept. 16 with WG updates.
-*  DataProcessing sprint is done. Need to turn the discussion/results into action items and github issues.
+*  Review clonal abundance calculations (`#543`_) and revisit
+   ``*_count`` fields (`#161`_).
+*  DataProcessing sprint is done, need to turn the discussion/results
+   into action items and Github issues.
 
 -------
 Minutes
@@ -27,23 +31,60 @@ Meta
 ====
 
 *  Date: Mon, 2021-09-13 18:00 UTC
-*  Present:
-*  Regrets:
+*  Present: Brian, Chaim, Christian, Felix, Francisco, Jason, Katharina,
+   Scott, Susanna
 
 
 Topics
 ======
+
+*  Susanna will apply for Open Source Status for AIRR Standards repo for
+   Docker. If this works, we could build a container for code testing
+   there and pull into Github Actions. Jason will work on the latter.
+   Alternatively we could apply for status as an Open Source project
+   with Travis. If all else fails, see whether AIRR-C could pay the
+   annual fees for these services (est. 1.2 kUSD p.a.).
+*  Single-cell representation (`#409`_): Had a look at a "big" table TSV
+   (basically an n*m matrix with headers). Problem with headers as the
+   property names (e.g., "PAX5") are not known upfront. Also, some tools
+   might want to store multiple values (e.g., id, label, gid). Will
+   therefore try normalized approach instead
+   (``[cell_id, property, value``]). Implementation for on-disk and the
+   Schema for next call. Linkage on-disk is expected to happen via the
+   Manifest file. ``cell_id`` should only be considered unique in the
+   context provided by the repository / created by the Manifest. This
+   might become stricter in the future.
+*  JSON/YAML: Agreement that tools MAY support YAML but SHALL support
+   JSON. If users do not want to write JSON manually, they can write
+   YAML and convert it (lossless). Need to update this in the Docs,
+   which current suggest that YAML is an expected output format 
+   (`#547`_).
+*  Should revisit "AIRR compliance" of tools: First, the list of
+   `applications supporting the rearrangement schema`_ needs to be
+   updated, as several of the tools still do not support the
+   Rearrangement TSV. Second, the difference between "full"
+   AIRR-compliance (as indicated by the badge awarded by the Software
+   WG) and "just" supporting the Rearrangement TSV should be worked
+   out, also in regards to support for other AIRR Schema objects. Will
+   continue the discussion in the next call.
+*  Last three points of the agenda were pushed to the agenda of the
+   next call (`Call 2021-10`_.)
 
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
-.. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#541`: https://github.com/airr-community/airr-standards/pull/541
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
 .. _`#530`: https://github.com/airr-community/airr-standards/issues/530
 .. _`#543`: https://github.com/airr-community/airr-standards/issues/543
 .. _`#161`: https://github.com/airr-community/airr-standards/issues/161
+.. _`#547`: https://github.com/airr-community/airr-standards/issues/547
+
+.. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
+.. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
+.. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10
+
+.. _`applications supporting the rearrangement schema`: https://docs.airr-community.org/en/stable/resources/rearrangement_support.html

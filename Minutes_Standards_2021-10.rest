@@ -1,0 +1,55 @@
+.. _standards-call-2021-10:
+
+======================
+Standards Call 2021-10
+======================
+
+------
+Agenda
+------
+
+*  Follow-up on Travis/Github Actions (`#484`_, `#541`_)
+*  Follow-up on implementation of `CellProperties`, both for on-disk
+   as well as in the schema (`#409`_).
+*  JSON/YAML support: Clean up docs (`#547`_)
+*  Follow-up on "AIRR compliance" (`Call 2021-09`_)
+*  Pushed over from `Call 2021-09`_ :
+
+   *  Current status of the discussion on ``Germline``/``Genotype``
+      representation in the Schema (`#530`_).
+   *  Review clonal abundance calculations (`#543`_) and revisit
+      ``*_count`` fields (`#161`_).
+   *  ``DataProcessing`` sprint is done, need to turn the discussion and
+      results into action items and Github issues.
+   
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2021-10-04 18:00 UTC
+*  Present:
+*  Regrets:
+
+
+Topics
+======
+
+*  [...]
+*  [...]
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#484`: https://github.com/airr-community/airr-standards/issues/484
+.. _`#541`: https://github.com/airr-community/airr-standards/pull/541
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`#530`: https://github.com/airr-community/airr-standards/issues/530
+.. _`#543`: https://github.com/airr-community/airr-standards/issues/543
+.. _`#161`: https://github.com/airr-community/airr-standards/issues/161
+.. _`#547`: https://github.com/airr-community/airr-standards/issues/547
+
+.. _`Call 2021-09`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-09

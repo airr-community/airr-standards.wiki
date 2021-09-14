@@ -29,37 +29,55 @@ Meta
 ====
 
 *  Date: Mon, 2021-08-09 18:00 UTC
-*  Present:
-*  Regrets:
-
+*  Present: Brian, Chaim, Christian, Felix, Francisco, Jason, Katharina,
+   Kenneth, Kira, Scott
+*  Regrets: Artur
 
 Topics
 ======
 
-* Review AIRR Glossary of terms and comment. See:
+*  Terms for WG products: Now created a `Terminology GDoc`_ to collect
+   ideas and feedback on terms that should be subject to usage guide-
+   lines for AIRR-C-approved documents. Please comment until the next
+   call. Also please have a look at the following other resource for
+   Glossaries and terms:
 
-  1. https://zenodo.org/record/5095381#.YT6UCp5Kjyo
-  2. https://docs.airr-community.org/en/stable/appendix/terms.html
+   1.  https://zenodo.org/record/5095381#.YT6UCp5Kjyo
+   2.  https://docs.airr-community.org/en/stable/appendix/terms.html
 
-* We will attempt to reduce the runtime of Travis CI test first, then test GitHub Actions if that is insufficient.
+*   We will attempt to reduce the runtime of Travis CI test first, then
+    test GitHub Actions if that is insufficient. Will follow-up with
+    Artur regarding alternative compute resources next time. On a related
+    note, also Docker Hub stopped to perform autobuilds of containers for
+    free accounts (the pricing is more modest, though). This will likely
+    not affect the WG directly, but potentially some of its
+    members/associated projects.
 
-* `#409`
+*  Discussion on single-cell representation (`#409`_):
 
-  1. We can use `sample_processessing_id` for the library identifier.
-  2. We're good to proceed to experimental schema definition with these rules.
-  3. Discussion of `CellPropertyVector`.
+   1.  We can use `sample_processessing_id` for the library identifier.
+   2.  We are good to proceed to experimental schema definition with
+       these rules.
+   3.  Discussion of `CellPropertyVector`.
 
-* Discussion of whether YAML or JSON should be the default for Repertoire and other non-TSV schema. To be continued...
+*  Discussion of whether YAML or JSON should be the default for
+   Repertoire and other non-TSV schema. To be continued...
+*  Did not discuss the last two points on the agenda, pushed to next
+   call.
+*  September meeting we be moved off-cycle, 1 week later, to accommodate
+   the US labor day holiday. This will **not** affect the following
+   calls, so the next-but-one will be on Mon, 2021-10-04 as scheduled.
 
-* September meeting we be moved off-cycle, 1 week later, to accommodate the US labor day holiday.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`Call 2021-07`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-07
-.. _`#484`: https://github.com/airr-community/airr-standards/issues/484
-.. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
-.. _`start here`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-893789702
+.. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#530`: https://github.com/airr-community/airr-standards/issues/530
+
+.. _`Call 2021-07`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-07
+.. _`Call 2021-06`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-06
+.. _`start here`: https://github.com/airr-community/airr-standards/issues/409#issuecomment-893789702
+.. _`Terminology GDoc`: https://docs.google.com/document/d/1YMOTIJFjOW85ZB__7LcaWQDzSSjlHBo3-irAVu2kgoY
