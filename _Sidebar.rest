@@ -42,9 +42,38 @@ Minutes 2020
 Minutes 2019
 ------------
 
-*  `MiniStd Call 2019-12 <Minutes_MiniStd_2019-12>`_
 *  `MiniStd Call 2019-11 <Minutes_MiniStd_2019-11>`_
 *  `MiniStd Call 2019-10 <Minutes_MiniStd_2019-10>`_
 *  `MiniStd Call 2019-09 <Minutes_MiniStd_2019-09>`_
 *  `MiniStd Call 2019-08 <Minutes_MiniStd_2019-08>`_
 *  `MiniStd Call 2019-07 <Minutes_MiniStd_2019-07>`_
+*  `MiniStd Call 2019-06 <Minutes_MiniStd_2019-06>`_
+*  `MiniStd Call 2019-05 <Minutes_MiniStd_2019-05>`_
+*  `MiniStd Call 2019-04 <Minutes_MiniStd_2019-04>`_
+*  `MiniStd Call 2019-03 <Minutes_MiniStd_2019-03>`_
+*  `MiniStd Call 2019-02 <Minutes_MiniStd_2019-02>`_
+*  `MiniStd Call 2019-01 <Minutes_MiniStd_2019-01>`_
+
+
+Minutes 2018
+------------
+
+*  `MiniStd Call 2018-12 <Minutes_MiniStd_2018-12>`_
+*  `MiniStd Call 2018-11 <Minutes_MiniStd_2018-11>`_
+*  `MiniStd Call 2018-10 <Minutes_MiniStd_2018-10>`_
+*  `MiniStd Call 2018-09 <Minutes_MiniStd_2018-09>`_
+*  `MiniStd Call 2018-08 <Minutes_MiniStd_2018-08>`_
+*  `MiniStd Call 2018-07 <Minutes_MiniStd_2018-07>`_
+*  `MiniStd Call 2018-06 <Minutes_MiniStd_2018-06>`_
+*  `MiniStd Call 2018-05 <Minutes_MiniStd_2018-05>`_
+*  `MiniStd Call 2018-04 <Minutes_MiniStd_2018-04>`_
+*  `MiniStd Call 2018-03 <Minutes_MiniStd_2018-03>`_
+*  `MiniStd Call 2018-02 <Minutes_MiniStd_2018-02>`_
+*  `MiniStd Call 2018-01 <Minutes_MiniStd_2018-01>`_
+
+
+Minutes 2017
+------------
+
+*  `MiniStd Call 2017-xx <Minutes_MiniStd_2017-xx>`_
+
