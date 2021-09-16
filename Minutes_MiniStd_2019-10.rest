@@ -1,7 +1,7 @@
-.. _ministd-call-2019-11:
+.. _ministd-call-2019-10:
 
 ====================
-MiniStd Call 2019-11
+MiniStd Call 2019-10
 ====================
 
 ------
@@ -60,7 +60,7 @@ Follow-up
 
 *  Human Population Genetics XT: We will get feedback from GLDB WG in
    their November call. The proposal will be put to a vote in
-   `MiniStd Call 2019-12`_, please comment on Github (`#264`_, `#265`_).
+   `MiniStd Call 2019-11`_, please comment on Github (`#264`_, `#265`_).
 
 
 New topics
@@ -117,7 +117,7 @@ New topics
    Note that this is a work-around for using the Github Wiki. Otherwise
    the labels on the top of each document could be used instead
 
-.. _`MiniStd Call 2019-12`: Minutes_MiniStd_2019-12
+.. _`MiniStd Call 2019-11`: Minutes_MiniStd_2019-11
 
 .. == Other Unlisted Links ==
 .. _`INSDC Feature Table`: http://www.insdc.org/documents/feature-table

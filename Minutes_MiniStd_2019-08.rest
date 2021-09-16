@@ -1,7 +1,7 @@
-.. _ministd-call-2019-09:
+.. _ministd-call-2019-08:
 
 ====================
-MiniStd Call 2019-09
+MiniStd Call 2019-08
 ====================
 
 ------
@@ -66,7 +66,7 @@ New topics
 *  We agreed that adding country information regarding place of birth
    (``Subject``) and place of sampling (``Sample``) would be a valuable
    addition. Will look into encoding of this information and MiAIRR
-   status and discuss again in `MiniStd Call 2019-10`_.
+   status and discuss again in `MiniStd Call 2019-09`_.
 *  Should relations between subjects be moved into ``Study``: While
    there was a consensus that this would simplify working with more
    complex relationships (e.g. grand-parents to grand-children), there
@@ -86,4 +86,4 @@ New topics
    Note that this is a work-around for using the Github Wiki. Otherwise
    the labels on the top of each document could be used instead
 
-.. _`MiniStd Call 2019-10`: Minutes_MiniStd_2019-10
+.. _`MiniStd Call 2019-09`: Minutes_MiniStd_2019-09

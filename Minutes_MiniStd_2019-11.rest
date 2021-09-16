@@ -1,7 +1,7 @@
-.. _ministd-call-2019-12:
+.. _ministd-call-2019-11:
 
 ====================
-MiniStd Call 2019-12
+MiniStd Call 2019-11
 ====================
 
 ------
@@ -68,8 +68,8 @@ Follow-up
    However, as it does not affect the existence of the ``[vdj]_call``
    fields, which we require for Set 6, it is **not** a MiniStd topic.
 *  Inclusion of species information for cell and locus annotation: As
-   discussed during the `MiniStd Call 2019-10`_ and decided in
-   `MiniStd Call 2019-11`_, we want to introduce fields to provide
+   discussed during the `MiniStd Call 2019-09`_ and decided in
+   `MiniStd Call 2019-10`_, we want to introduce fields to provide
    species information for the ``cell_*`` and ``locus`` fields to 
    address issue `#137`_. The respective changes were introduced in PR
    `#260`_, however it turns out that it is problematic to add
@@ -134,6 +134,6 @@ New topics
    Note that this is a work-around for using the Github Wiki. Otherwise
    the labels on the top of each document could be used instead
 
+.. _`MiniStd Call 2019-09`: Minutes_MiniStd_2019-09
 .. _`MiniStd Call 2019-10`: Minutes_MiniStd_2019-10
-.. _`MiniStd Call 2019-11`: Minutes_MiniStd_2019-11
 .. _`MiniStd Call 2020-01`: Minutes_MiniStd_2020-01
