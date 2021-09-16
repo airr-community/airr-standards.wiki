@@ -1,0 +1,43 @@
+Meta: 2018-10-12, 13:30 UTC
+
+
+** Present **
+Ahmad, Christian, Corey, Florian, Jamie F., Lindsay, Steve
+
+** Organization **
+= Move December call =
+- Our *December* call will take place *one week ahead* of schedule,
+  i.e. on 2018-12-07 at 6:30 PST / 9:30 EST / 15:30 CET. This is only a
+  *temporary* change, November and January calls are still/again on
+  the second Friday of the month.
+
+** New Topics **
+= Joint Vocabulary/Ontology Team =
+- We will tackle vocabularies in a joint effort with ComRepo over the
+  next months. If you want to participate in this, please join the following
+  mailing list: https://groups.google.com/d/forum/airr-vocab-ontol
+
+= Future of MiniStd WG =
+- Proposal: Convert MiniStd into a standing committee assuming custody
+  for all AIRR standards that are not under active development. Would be
+  put to a vote at AIRR2019, should finalize our "homework" (i.e. make own
+  data MiAIRR-compliant) until then. Current "Metaanalysis" activities will
+  be moved into a new "AIRR Ecosystem demostration" WG. Christian
+  will follow up with ExCom on this.
+
+= Joint Session at AIRR2019 =
+- We will have a joint 3-hour session with ComRepo and DataRep at AIRR2019.
+  This session should include WG reports and a panel discussion. If you have
+  any input on topics, please let us know.
+
+** MiAIRR 1.1 **
+= New subset in Data set 3 =
+- To better represent the difference between DNA libraries and sequencing
+  runs, lines 61 to 67 of the current MiAIRR table will be moved into a new
+  subset "3/sequencing".
+
+** MiAIRR 2.0 **
+= Single-cell standards =
+- In the context of the "iReceptor Plus" consortium, several AIRR-associated 
+  groups will start working on standardization of single-cell related 
+  information. If you want to participate, please get in touch with Christian.

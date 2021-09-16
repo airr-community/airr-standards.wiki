@@ -1,0 +1,41 @@
+Meta: 2019-06-14, 13:30 UTC
+
+
+** Present **
+Ahmad, Brian, Christian, Erand, Florian, John, Marcos, Nina, Sri
+
+** AIRR2019 **
+= General Summary =
+- First AIRR meeting in Europe, substantial number of newcomers
+- Good progress regarding the collaboration with IMGT
+
+= MiniStd reporting and proposals =
+- Presentations and full text of the motions can be found here:
+https://drive.google.com/drive/folders/1smE-gq0v3SLEqLF_sKK4WSRr2qfiX-9M
+
+= New/Planned Activities =
+* Diagnostics WG (planned): Already over 25 people interested.
+  Contact Florian for details.
+* Metaanalysis and Ecosystems Demostrator: Activity was shelved
+  due to a lack of interest and/or resources. ComRepo will revisit
+  this topic early 2020.
+* Ethics & Legal: GDPR, IP et al. Contact Jake Sherkow or Tania
+  Bubella for details.
+* Ontologies & Vocabularies: Will continue as joint team, next
+  sprint will be in September/October
+
+** Submission to NCBI **
+- AIRR-seq data submission to SRA+TLS works, 1.8 M sequences
+  so far. TLS (Targeted loci study) facilitates storage of quasi-HTS
+  data in Genbank.
+- CAIRR/CEDAR provides user-friendly interface for the submission
+  of MiAIRR Set 1-4 data. However, Set 5 and 6 are still challenging.
+- Will need to continue discussion on versioning of metadata
+  schema and rebasing of existing data sets.
+
+** Future activities **
+- Will restart work on the manuscript in July, current version here:
+  https://docs.google.com/document/d/1TsNYgLoRExCxu0aYu_RC7x8FbCtwqOBsRGRMj8n8vjc
+- Will also discuss about how data and metadata can be deposited and retrieved
+  from general purpose repositories (e.g. NCBI). This might lead to the definition
+  of further action items for the WG.

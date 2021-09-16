@@ -1,0 +1,43 @@
+Meta: 2018-06-11, 13:30 UTC
+
+
+** Present **
+Ahmad, Christian, Jamie F., Jean, Lindsay
+
+** Organization **
+- Report from ExCom on 2018-05-14 [Christian]
+- Presentation of preliminary agenda of AIRR 2019 meeting [Jean]
+  (will be sent around on the mailing list soon)
+- Potential collaboration with people from NMDP [Christian]
+  (see https://github.com/nmdp-bioinformatics/dash )
+
+** Housekeeping **
+= Documentation =
+- Draft version of CEDAR-AIRR Short Manual now online [Ahmad]
+- Updated NCBI-based submission manual [Ahmad]
+
+** MiAIRR 1.1 **
+= Metaanalysis data sets =
+- Jamie is working on a number of HIV data sets, will report in July
+- Jean now has two SLE data sets, working on a third.
+- If noone identifies any cancer-related data sets until the next call
+  we will scratch it from the list and continue with the previous two.
+
+= Inclusion in journal's submission guidelines =
+- Drafted letter to Nat Immunol editor. Please comment until 2018-06-18:
+  https://docs.google.com/document/d/1ftGiO0sl1pRuwkpiRPCbB307iAApTt62AjV_QQ2mfP4/edit?usp=sharing
+
+= CEDAR for AIRR (CAIRR) =
+- CAIRR has done a number of test submissions and will likely
+  go live within the next days/week. There are still some inconveniences
+  but the WG agrees that these should not be considered blockers for
+  the release of CAIRR. 
+
+= Required / Recommended MiAIRR fields =
+- see Issue #96: https://github.com/airr-community/airr-standards/issues/96
+
+= Ontologies / Vocabularies for MiAIRR fields =
+- Brian is interested in working on this from the ComRepo side. Please
+  get in touch with him if you are interested, too. The current Github
+  issues related to this topic can be found here:
+  https://github.com/airr-community/airr-standards/issues?q=is%3Aissue+label%3AOntology

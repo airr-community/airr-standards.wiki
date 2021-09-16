@@ -1,0 +1,40 @@
+Meta: 2018-05-11, 13:30 UTC
+
+
+** Present **
+Ahmad, Brian, Christian, Corey, Florian, John, Lindsay, Steven
+
+** Organization **
+- ExComm call on Monday: Christian and Florian will report on:
+-- Improved documentation and specifications, work on ontologies
+-- CEDAR for AIRR
+-- Meta-analysis study
+
+** MiAIRR 1.1 **
+= Metaanalysis data sets =
+- No final confirmation (yet) for new data sets, but positive feedback
+from Jean, Brian and Steve
+- The metaanalysis will likely focus on autoimmunity (as this is the
+majority of DS we will likely get), we will attempt to finalize this decision
+in the June call
+
+= Inclusion in journal's submission guidelines =
+- Will approach Nat Immunol editor within the next weeks. The draft letter
+can be found here:
+https://docs.google.com/document/d/1ftGiO0sl1pRuwkpiRPCbB307iAApTt62AjV_QQ2mfP4/edit?usp=sharing
+
+= Issues on GitHub =
+- Most of the issues concerning MiAIRR (technical and content-wise) are
+now handled on the AIRR Standards issue tracker on GitHub:
+https://github.com/airr-community/airr-standards/issues
+Please check regularly whether there is anything you can contribute to.
+
+** Housekeeping **
+= Documentation =
+- Include a short introduction for CEDAR-based submissions [John, Ahmad]
+- Update NCBI-based submission manual [Ahmad]
+
+= AIRR Community home page =
+- In the process of being intrated into TAbS site. Will receive an account
+for direct editing of the MiniStd page. Current account holder is Christian,
+please let him know I you would like to be in charge.

@@ -1,0 +1,33 @@
+Meta: 2018-07-13, 13:30 UTC
+
+
+** Present **
+Ahmad, Christian, Florian, Jean, John, Lindsay, Uri L.
+
+** Organization **
+= AIRR 2019 conference =
+- First speakers requested
+- Currently trying to identify other groups that are hosting AIRR data
+  repositories or have defined standards for the planed panel discussion
+  at the meeting. Jean will open a wiki to collect entries on https://b-t.cr.
+
+** MiAIRR 1.1 **
+= CEDAR integration (CAIRR) =
+- Testing completed, will go live next Monday
+- Fixed issue when searching large ontologies (work-around, will fix in
+  BioPortal eventually)
+- ImmPort is working on support for dual-submissions via CEDAR
+
+= Inclusion in journal's submission guidelines =
+- With CAIRR going online, we will now contact Nat Immunol
+  editor with previously discussed letter.
+
+** New topics **
+- Uri: DataRep WG will start working on physical file format for
+  rearrangement data. If you want to be involved contact Uri Laserson.
+-- John: CEDAR has already done some work on this topic, see:
+--- CEDAR Template Model v1.4 (technical details):
+      https://metadatacenter.org/sites/default/files/artifact/CEDARTemplateModelv1.4.0.pdf
+--- An Open Repository Model for Acquiring Knowledge about Scientific
+    Experiments (paper):
+    https://metadatacenter.org/open-repository-model

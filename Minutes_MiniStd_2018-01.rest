@@ -1,0 +1,31 @@
+Meta: 2018-01-12, 13:30 UTC
+
+
+** Present **
+Ahmad, Christian, Corey, Florian, John, Lindsay, Steve
+
+** Housekeeping **
+- GitHub
+-- Guidelines for contributors process have been drafted by Scott, Jason and Uri, see
+[https://github.com/airr-community/airr-standards/blob/master/CONTRIBUTING.md].
+-- Documentation currently on Overleaf will be moved to GitHub (see below).
+
+** Sub-Groups **
+
+= MiAIRR1.1 =
+- Documentation (NCBI specifications & NCBI submission guide) will be moved to
+Github and updated until the next call [Christian, Ahmad]
+- Steve's group will evaluate whether their current scripts could be used for a
+NCBI data retrieval tool set [Steve]
+- Meta-analysis will focus on human. Topic ideas that were discussed include:
+-- Infection : Flu
+-- Autoimmunity : SLE
+-- Malignancies : ?
+
+** Other / new topics **
+- Approach Nature Immunology to obtain a shareable read-only link to the
+MiAIRR manuscript [Florian]
+- Should we do a "Community Outreach" at the systems immunology workshop
+organized by Deborah Dunn-Walters (end of March; Guildford, UK)
+[https://systemsimmunology2018.wordpress.com]? Submit an abstract
+covering MiAIRR manuscript? Anyone planing to go there?

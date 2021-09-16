@@ -1,0 +1,37 @@
+Meta: 2018-09-14, 13:30 UTC
+
+
+** Present **
+Ahmad, Christian, Florian, Jean-Philippe, John, Steve
+
+** Organization **
+= Report from ExComm call =
+- There are different interpretation on how deep/close the integration of AIRR 
+  into TAbS should be. This will be an topic for discussion and decision at
+  AIRR2019.
+- Domain/URL discussion continues. Current state:
+-- WG emails will use `airrc.antibodysociety.org`.
+-- Web site move and preservation of deep links is unresolved. Currently
+  `airr-community.org` is flagged as "Moved Permanently" (HTTP 301) to 
+  `antibodysociety.org/airrc`, which breaks previous links.
+- Comm SC has received provisional approval.
+
+= PIRD Database =
+- A group at BGI has published a manuscript about a new database for AIRR 
+  data: https://www.biorxiv.org/content/biorxiv/early/2018/08/25/399493.full.pdf
+  ComRepo will take the lead in interacting with the authors.
+
+** New Topics **
+= Metaanalysis =
+- Food for thought: Should the demonstration of the usefulness of AIRR standards
+  be limited to MiAIRR/NCBI or should we rather aim do show the "whole stack", i.e.
+  MiAIRR/DataRep Standard/ComRepo API?
+
+= Single-cell standards =
+- In the context of the "iReceptor Plus" consortium, several AIRR-associated 
+  groups will start working on standardization of single-cell related 
+  information. If you want to participate, please get in touch with Christian.
+
+** MiAIRR 1.1 **
+= Nat Immunol submission guidlines =
+- Letter has been sent out
