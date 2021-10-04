@@ -8,7 +8,7 @@ Standards Call 2021-10
 Agenda
 ------
 
-*  Follow-up on Travis/Github Actions (`#484`_, `#541`_)
+*  Follow-up on Travis/Github Actions (`#484`_, `#541`_, `#546`_)
 *  Follow-up on implementation of `CellProperties`, both for on-disk
    as well as in the schema (`#409`_).
 *  JSON/YAML support: Clean up docs (`#547`_)
@@ -51,6 +51,7 @@ Topics
 .. _`#530`: https://github.com/airr-community/airr-standards/issues/530
 .. _`#543`: https://github.com/airr-community/airr-standards/issues/543
 .. _`#161`: https://github.com/airr-community/airr-standards/issues/161
+.. _`#546`: https://github.com/airr-community/airr-standards/pull/546
 .. _`#547`: https://github.com/airr-community/airr-standards/issues/547
 .. _`#549`: https://github.com/airr-community/airr-standards/issues/549
 
