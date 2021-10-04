@@ -49,26 +49,26 @@ Topics
 
    *  Every property will have one (locally) unique ``feature_id``
       (which is rather a *label* than an *ID*). Additional PIDs for a
-	  ``feature_id`` might be included as:
+      ``feature_id`` might be included as:
 
-	  *  additional keys in the JSON
-	  *  normalized representation in a relational DB backend
-	  *  additional files for a matrix TSV, as defined by `AnnData`_.
+      *  additional keys in the JSON
+      *  normalized representation in a relational DB backend
+      *  additional files for a matrix TSV, as defined by `AnnData`_.
 
    *  We agreed that the TSV and the JSON may look structurally
       different, i.e., TSV being a matrix (one row per cell) while the
-	  JSON being an normalized hash-of-hashes.
+      JSON being an normalized hash-of-hashes.
    *  Normalization (division operation, not the data representation)
       is useful when data is queried in a repository, but people will
-	  usually want to download non-normlized data, to apply their own
-	  routines. This might ultimately require the storage of at least
-	  two levels of the same data (i.e., two matrices).
+      usually want to download non-normlized data, to apply their own
+      routines. This might ultimately require the storage of at least
+      two levels of the same data (i.e., two matrices).
    *  To keep moving, we will only support a single ``feature_id`` for
       now, but keep a future extension of feature IDs/labels open. The
       API will deliver JSON-formated data, which will be identical to
       the on-disk JSON file. The TSV will be plain matrix with a column
       header and a ``cell_id`` index column. This will be potentially
-	  expanded with further AnnData files.
+      expanded with further AnnData files.
 
 *  JSON/YAML support: Brian will work on the docs, will continue next
    call.
