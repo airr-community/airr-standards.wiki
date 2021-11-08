@@ -11,6 +11,7 @@ Agenda
 *  Review clonal abundance calculations (`#543`_) and revisit
    ``*_count`` fields (`#161`_).
 *  Follow-up on Travis/Github Actions (`#484`_, `#541`_, `#546`_)
+*  Follow-up on example Cell schema files (`#409_`) here: https://gitlab.hzdr.de/scireptor/scireptor_airr_xchange/-/tree/jsonize_add_info/tests/test_data
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
 *  JSON/YAML support: Clean up docs (`#547`_)
 
@@ -39,6 +40,7 @@ Topics
 .. ======================================================================
 
 .. _`#161`: https://github.com/airr-community/airr-standards/issues/161
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
 .. _`#543`: https://github.com/airr-community/airr-standards/issues/543
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#541`: https://github.com/airr-community/airr-standards/pull/541
