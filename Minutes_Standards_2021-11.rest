@@ -8,6 +8,7 @@ Standards Call 2021-11
 Agenda
 ------
 
+*  End of year meeting schedule.
 *  Review clonal abundance calculations (`#543`_) and revisit
    ``*_count`` fields (`#161`_).
 *  Follow-up on Travis/Github Actions (`#484`_, `#541`_, `#546`_)
