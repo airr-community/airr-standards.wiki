@@ -43,8 +43,13 @@ Topics
 *  Cell schema files: Exchange format should be simple; current proposal
    is a simple implementation; needs demo with 10X; needs to show that
    conversion into sparse matrix is feasible.
-*  Count field proposal for (`#543`_): Rename ``clone_abundance`` to ``clone_count``; Rename ``sequence_count`` to ``umi_count``; 
-   in Clone, we can use ``duplicate_count`` for the sum of ``duplicate_count``; ``sequence_count``, as defined, can be dropped.
+*  Count field proposal for (`#543`_): 
+
+   *  Rename ``clone_abundance`` to ``clone_count``
+   *  Rename ``sequence_count`` to ``umi_count``; 
+   *  In Clone, we can use ``duplicate_count`` for the sum of ``duplicate_count``
+   *  ``sequence_count``, as defined, can be dropped.
+
 *  JSON/YAML support: Nothing additional to discuss. We just need to clean up the docs. 
 
 .. ======================================================================
