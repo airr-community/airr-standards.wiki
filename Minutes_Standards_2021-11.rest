@@ -45,7 +45,7 @@ Topics
    conversion into sparse matrix is feasible.
 *  Count field proposal for (`#543`_): Rename ``clone_abundance`` to ``clone_count``; Rename ``sequence_count`` to ``umi_count``; 
    in Clone, we can use ``duplicate_count`` for the sum of ``duplicate_count``; ``sequence_count``, as defined, can be dropped.
-
+*  JSON/YAML support: Nothing additional to discuss. We just need to clean up the docs. 
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
