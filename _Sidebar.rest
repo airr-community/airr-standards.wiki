@@ -4,12 +4,13 @@ Contents
 Agenda Next Call
 ----------------
 
-*  `Standards Call 2021-12 <Minutes_Standards_2021-12>`_
+*  `Standards Call 2022-01 <Minutes_Standards_2022-01>`_
 
 
 Minutes 2021
 ------------
 
+*  `Standards Call 2021-12 <Minutes_Standards_2021-12>`_
 *  `Standards Call 2021-11 <Minutes_Standards_2021-11>`_
 *  `Standards Call 2021-10 <Minutes_Standards_2021-10>`_
 *  `Standards Call 2021-09 <Minutes_Standards_2021-09>`_

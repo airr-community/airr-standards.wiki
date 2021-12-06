@@ -1,7 +1,7 @@
-.. _standards-call-2021-xx:
+.. _standards-call-2022-xx:
 
 ======================
-Standards Call 2021-xx
+Standards Call 2022-xx
 ======================
 
 ------
@@ -10,7 +10,7 @@ Agenda
 
 *  First agenda point discussing Github issue `#xxx`_
 *  Second agenda point following up on the discussion during
-   `Call  2021-aa`_ regarding Issue `#yyy`_. 
+   `Call  2022-aa`_ regarding Issue `#yyy`_. 
 
 -------
 Minutes
@@ -19,7 +19,7 @@ Minutes
 Meta
 ====
 
-*  Date: Mon, 2021-mm-dd 18:00 UTC
+*  Date: Mon, 2022-mm-dd 19:00 UTC
 *  Present: Alice, Bob
 *  Regrets: Eve, Mallory
 
@@ -36,4 +36,4 @@ Topics
 
 .. _`#xxx`: https://github.com/airr-community/airr-standards/issues/xxx
 .. _`#yyy`: https://github.com/airr-community/airr-standards/issues/yyy
-.. _`Call 2021-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-aa
+.. _`Call 2022-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2022-aa

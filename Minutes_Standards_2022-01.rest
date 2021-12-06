@@ -1,0 +1,50 @@
+.. _standards-call-2022-01:
+
+======================
+Standards Call 2022-01
+======================
+
+------
+Agenda
+------
+
+*  Travis/Github Actions: Travis has been turned-off, any issues
+   observed? (`#484`_, `#541`_, `#546`_)
+*  `Call 2021-08`_ notes: Follow up on ComRepo feedback, see
+   `Call 2021-12`_.
+*  Terminology documents (`#549`_).
+*  Cell schema (`#409`_)
+*  ``keywords_study`` (`#515`_, `#569`_)
+
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2022-01-24 19:00 UTC
+*  Present: --
+*  Regrets: --
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#484`: https://github.com/airr-community/airr-standards/issues/484
+.. _`#541`: https://github.com/airr-community/airr-standards/pull/541
+.. _`#546`: https://github.com/airr-community/airr-standards/pull/546
+.. _`#549`: https://github.com/airr-community/airr-standards/issues/549
+.. _`#515`: https://github.com/airr-community/airr-standards/issues/515
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`#569`: https://github.com/airr-community/airr-standards/pull/569
+.. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
+.. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
