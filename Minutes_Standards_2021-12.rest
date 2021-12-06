@@ -21,7 +21,8 @@ Agenda
 
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
 *  Follow-up on Travis/Github Actions (`#484`_, `#541`_, `#546`_)
-*  Follow-up on example Cell schema files (`#409`_): https://gitlab.hzdr.de/scireptor/scireptor_airr_xchange/-/tree/jsonize_add_info/tests/test_data
+*  Follow-up on example Cell schema files (`#409`_), converted 10X
+   data set is here: https://hub.dkfz.de/s/GXGJdLcgnJm9jJa
 *  keywords_study (`#515`_) resolution? 
 
 -------
