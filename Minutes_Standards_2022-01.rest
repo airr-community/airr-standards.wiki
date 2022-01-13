@@ -8,6 +8,13 @@ Standards Call 2022-01
 Agenda
 ------
 
+*  Germline-related objects: Introduced and further updated in PRs
+   `#530`_, `#566`_ and `#568`_. Still numerous open questions
+   (`#559`_, `#562`_) that require a discussion about scope, intended
+   use cases, and potential MiAIRR inclusion.
+*  Generic ``Contributor`` object: Schema has now multiple data
+   structures that annotate researchers involved in a study and their
+   roles. We should try to consolidate this. (`#552`_)
 *  Travis/Github Actions: Travis has been turned-off, any issues
    observed? (`#484`_, `#541`_, `#546`_)
 *  `Call 2021-08`_ notes: Follow up on ComRepo feedback, see
@@ -39,6 +46,13 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
+
+.. _`#530`: https://github.com/airr-community/airr-standards/pull/530
+.. _`#566`: https://github.com/airr-community/airr-standards/pull/566
+.. _`#568`: https://github.com/airr-community/airr-standards/pull/568
+.. _`#559`: https://github.com/airr-community/airr-standards/issues/559
+.. _`#562`: https://github.com/airr-community/airr-standards/issues/562
+.. _`#552`: https://github.com/airr-community/airr-standards/issues/552
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#541`: https://github.com/airr-community/airr-standards/pull/541
 .. _`#546`: https://github.com/airr-community/airr-standards/pull/546
