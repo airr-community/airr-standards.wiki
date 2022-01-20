@@ -17,9 +17,11 @@ Agenda
    roles. We should try to consolidate this. (`#552`_)
 *  Travis/Github Actions: Travis has been turned-off, any issues
    observed? (`#484`_, `#541`_, `#546`_)
+*  Any points to raise at the ExCom/Co-Leads meeting in February?
+*  AIRR VI is coming up, any organizational things that this WG wants
+   to discuss?
 *  `Call 2021-08`_ notes: Follow up on ComRepo feedback, see
    `Call 2021-12`_.
-*  Terminology documents (`#549`_).
 *  Cell schema (`#409`_)
 *  ``keywords_study`` (`#515`_, `#569`_)
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
@@ -57,7 +59,6 @@ Topics
 .. _`#484`: https://github.com/airr-community/airr-standards/issues/484
 .. _`#541`: https://github.com/airr-community/airr-standards/pull/541
 .. _`#546`: https://github.com/airr-community/airr-standards/pull/546
-.. _`#549`: https://github.com/airr-community/airr-standards/issues/549
 .. _`#515`: https://github.com/airr-community/airr-standards/issues/515
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
 .. _`#569`: https://github.com/airr-community/airr-standards/pull/569
