@@ -22,7 +22,7 @@ Agenda
    to discuss?
 *  `Call 2021-08`_ notes: Follow up on ComRepo feedback, see
    `Call 2021-12`_.
-*  Cell schema (`#409`_)
+*  Cell schema (`#409`_) and associated pull request (`#574`_)
 *  ``keywords_study`` (`#515`_, `#569`_)
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
 
@@ -75,6 +75,7 @@ Topics
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
 .. _`#569`: https://github.com/airr-community/airr-standards/pull/569
 .. _`#549`: https://github.com/airr-community/airr-standards/issues/549
+.. _`#574`: https://github.com/airr-community/airr-standards/pull/574
 .. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
 .. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10
