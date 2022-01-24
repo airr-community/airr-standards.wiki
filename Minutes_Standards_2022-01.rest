@@ -52,25 +52,25 @@ Topics
 
    *  The property holding the allele designations is termed ``label``,
       as this reflects the intented use of this field in combination
-	  with a (yet to be developed) PID for the respective allele.
+      with a (yet to be developed) PID for the respective allele.
    *  All ``GermlineSet`` objects used in a study MUST be included as
       a local copy within a study (not the ``Study`` object), to ensure
       that links based on ``label`` cannot break. ``germline_set_ref``
       is provided as a backup to allow verification and check for
-	  updates.
+      updates.
    *  While the biological genotype is a property of a subject, the
       inferred ``Genotype`` is derived from a sample. Furthermore, as
       inference on a given repertoire may be carried out against
       different ``GermlineSet``, we need to move it further down in the
-	  object hierarchy to ``DataProcessing``. 
+      object hierarchy to ``DataProcessing``. 
    *  The ``[VDJ]_call`` fields reference by default to the alleles in
       ``GermlineSet``. A specific ``Genotype`` record is acting as a
       modifier to the ``GermlineSet``, in which ``undocumented_alleles``
-	  are additions (MAY be used by the gene caller), while all alleles
+      are additions (MAY be used by the gene caller), while all alleles
       belonging to one of the ``deleted_genes`` are excluded for them
-	  analysis (MUST NOT be used). Alleles in the ``GermlineSet`` that
+      analysis (MUST NOT be used). Alleles in the ``GermlineSet`` that
       are neither among the ``documented_alleles`` not excluded (see
-	  above) are considered to be potentially legit but undetected.
+      above) are considered to be potentially legit but undetected.
 
 *  Generic ``Contributor`` object: Has seen good progress on `#552`_.
    Will try to finalize this in the next call, please have a look and

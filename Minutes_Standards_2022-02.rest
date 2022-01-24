@@ -19,8 +19,21 @@ Agenda
    roles. We should try to consolidate this. (`#552`_)
 *  AIRR VI is coming up, any organizational things that this WG wants
    to discuss?
-*  `Call 2021-08`_ notes: Follow up on ComRepo feedback, see
-   `Call 2021-12`_.
+*  `Call 2021-08`_ notes: Follow up on ComRepo feedback (also see
+   `Call 2021-12`_), suggested restructuring:
+
+   *  TSV output SHOULD be supported for all data that is commonly
+      represented in tabular structures
+   *  All API endpoints SHOULD return JSON encodings
+   *  For some API endpoints it is possible to request TSV files
+   *  For any endpoints supporting TSV encodings these will be clearly
+      documented in the API Spec and/or Documentation
+   *  Endpoints that do not support TSV can reject TSV requests
+   *  If API endpoint returns a field then the content of that field in
+      JSON and TSV MUST be equivalent
+   *  Bottom line: API Endpoints that are JSON or JSON+TSV should be
+      defined in the spec/docs - the repositories don't get to choose.
+
 *  Cell schema (`#409`_) and associated pull request (`#574`_)
 *  ``keywords_study`` (`#515`_, `#569`_)
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
