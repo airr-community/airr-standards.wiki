@@ -10,6 +10,7 @@ Agenda
 
 *  Github Actions: Follow-up with Jason (`#484`_, `#541`_, `#546`_)
 *  Report from the ExCom/Co-Leads meeting
+*  Terminology documents (see `Call  2021-10`_, `#549`_).
 *  Germline-related objects: Introduced and further updated in PRs
    `#530`_, `#566`_ and `#568`_. Still numerous open questions
    (`#559`_, `#562`_) that require a discussion about scope, intended
@@ -36,7 +37,9 @@ Agenda
 
 *  Cell schema (`#409`_) and associated pull request (`#574`_)
 *  ``keywords_study`` (`#515`_, `#569`_)
-*  Terminology documents (see `Call  2021-10`_, `#549`_).
+*  Restarted activity on (`#404`_): Should we try to have a closer
+   integration of the ``Receptor`` object and ``MHCGenotype`` from the
+   Germline schema?
 
 
 -------
@@ -75,6 +78,7 @@ Topics
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
 .. _`#569`: https://github.com/airr-community/airr-standards/pull/569
 .. _`#549`: https://github.com/airr-community/airr-standards/issues/549
+.. _`#404`: https://github.com/airr-community/airr-standards/pull/404
 .. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
 .. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10
