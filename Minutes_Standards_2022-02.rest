@@ -10,6 +10,8 @@ Agenda
 
 *  Github Actions: Follow-up with Jason (`#484`_, `#541`_, `#546`_)
 *  Report from the ExCom/Co-Leads meeting
+*  AIRR VI is coming up, any organizational things that this WG wants
+   to discuss?
 *  Terminology documents (see `Call  2021-10`_, `#549`_).
 *  Germline-related objects: Introduced and further updated in PRs
    `#530`_, `#566`_ and `#568`_. Still numerous open questions
@@ -18,8 +20,6 @@ Agenda
 *  Generic ``Contributor`` object: Schema has now multiple data
    structures that annotate researchers involved in a study and their
    roles. We should try to consolidate this. (`#552`_)
-*  AIRR VI is coming up, any organizational things that this WG wants
-   to discuss?
 *  `Call 2021-08`_ notes: Follow up on ComRepo feedback (also see
    `Call 2021-12`_), suggested restructuring:
 
