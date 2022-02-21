@@ -59,8 +59,7 @@ Topics
 
 *  Github Actions: No issues so far. Travis is currently disabled, except for the release-1.3 branch, with only ~600 credits remaining.
 *  ``keywords_study`` (`#515`_, `#569`_) - BC: I think this can be removed from the agenda - it has been merged...
-*  Update = BC: Basic AIRR Spec based ontology checker working - uses a custom AIRR Spec at the moment so won't work in general
-** https://github.com/sfu-ireceptor/sandbox/tree/master/ontology-check
+*  Update = BC: Basic AIRR Spec based ontology checker working - uses a custom AIRR Spec at the moment so won't work in general (https://github.com/sfu-ireceptor/sandbox/tree/master/ontology-check) Related to `#524`_ discussion.
 
 ...
 
@@ -83,6 +82,7 @@ Topics
 .. _`#569`: https://github.com/airr-community/airr-standards/pull/569
 .. _`#549`: https://github.com/airr-community/airr-standards/issues/549
 .. _`#404`: https://github.com/airr-community/airr-standards/pull/404
+.. _`#524`: https://github.com/airr-community/airr-standards/pull/524
 .. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
 .. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10
