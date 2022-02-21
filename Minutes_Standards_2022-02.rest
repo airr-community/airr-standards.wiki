@@ -63,6 +63,7 @@ Topics
 *  We should strive for v1.4 release before AIRR-C Meeting VI:
 
    *  Set AIRR v1.4 Milestone due date to April 22, which is the Friday before the April CommRepo meeting, so CommRepo has some time to discuss before the AIRR-C meeting.
+   *  Major v1.4 issue for the ADC is the identifier definitions.
    *  Everyone please update their issues and pull requests with the correct Project and target Milestone.
    *  We will review v1.4 Milestone and decide on including in the March Standards WG meeting.
 
