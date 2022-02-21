@@ -57,6 +57,7 @@ Meta
 Topics
 ======
 
+*  Github Actions: No issues so far. Travis is currently disabled, except for the release-1.3 branch, with only ~600 credits remaining.
 *  ``keywords_study`` (`#515`_, `#569`_) - BC: I think this can be removed from the agenda - it has been merged...
 *  ...
 
