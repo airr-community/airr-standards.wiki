@@ -52,7 +52,7 @@ Meta
 *  Date: Mon, 2022-02-21 19:00 UTC
 *  Present: Aditi, Adrien, Brian, Christian, Felix, Jason, Jingyun,
    Scott, William, Ulrik
-*  Regrets: --
+*  Regrets: -
 
 
 Topics
@@ -67,30 +67,62 @@ Topics
 
    *  Set AIRR v1.4 Milestone due date to April 22, which is the Friday
       before the April ComRepo meeting, so ComRepo has some time to
-	  discuss before the AIRR-C meeting.
+      discuss before the AIRR-C meeting.
    *  Major v1.4 issue for the ADC is the identifier definitions.
    *  Everyone please update their issues and pull requests with the
       correct Project and target Milestone.
    *  We will review v1.4 Milestone and decide on including in the March
       Standards WG meeting.
 
-*  Terminology document: Please review consolidated `Google Sheet`_ by
-   February 25.
+*  Terminology document: There is now a consolidated list of terms in a
+   `Google Sheet`_, please review and comment until 2022-02-27.
 *  ``keywords_study``: PR `#569`_ has been merged.
-
 *  Continuing Germline discussion:
 
-   *  Issue `#559`_:
+   *  Referencing and updating allele records (`#559`_):
 
-      *  Multiple version -> no real support in the schema -> use version field of the 
-      *  Should have the label
-      *  Basically you don't. People copy GLS from a GLS repo and put it in their study. Also extended alleles
-         will be considered new alleles and will potentially stay like this before Williams will write more text on this.
+      *  ``GermlineSet`` cannot contain multiple version of an allele,
+         as there is no full-fledged support in the schema. However,
+         the ``release_version`` and ``release_date`` field can be used
+         to indicate that changes took place in an ``AlleleDescription``
+         between different ``GermlineSet`` records.
+      *  In case "temporary labels" are assigned to alleles, these
+         labels will - similar to regular gene symbols - be used in
+         for annotation in the ``Rearrangement``.``[vdj]_call`` fields.
+      *  There is no coordinated process to increment the
+         ``release_version`` of an ``AlleleDescription`` and/or a
+         ``GermlineSet``. Users will copy a germline set from a germline
+         set repository (e.g., OGRDB) and put it into their study to
+         ensure tight linkage. If users change either of these records,
+         during their analysis procedure they are expected to change the
+         version and date, but these changes will remain local to the
+         study using these modified records. If and how these changes
+         flow back to the germline set repository is beyond the scope
+         of the Standards WG. It should be noted that extended alleles
+         will be considered to be like new alleles, and thus also
+         trigger a version increase. William will add some guidance on
+         this in the Docs.
     
-   *  Issue `#562`_
+   *  Extended discussion around identifiers and references (`#562`_):
 
-      *  Longer discussion around identifiers
-      *  need both id (for local linking) and references to link out to the originating resource.
+      *  It seems to be clear that ``_id`` for ancillary objects (e.g.,
+         ``SequenceDelineationV``)are not necessary.
+      *  The main purpose of `_id` fields for now is to allow the local
+         linkage between objects within a study, which is expected to
+         include a copy of the utilized ``GermlineSet`` und ``Genotype``
+         records. This requires uniqueness of the ID, but not
+         resolvability.
+      *  Updated versions of a utilized ``GermlineSet`` may be retrieved
+         via the ``germline_set_ref``, which may contain a CURIE. This
+         reference needs to be resolvable, but not necessarily unique.
+         It is not expected that AIRR-seq repositories use this
+         reference to resolve queries (e.g., for a ``GermlineSet``), as
+         the records included in a study are considered to be most
+         accurate ones for *this* study,
+      *  The generic part of the discussion around IDs, PIDs, GIDs,
+         persistence and resolvability has been moved to `#347`_.
+
+*  Next call on Mon, 2022-02-21. Mind the (day-light saving time) Gap!
 
 
 .. ======================================================================
@@ -109,10 +141,12 @@ Topics
 .. _`#546`: https://github.com/airr-community/airr-standards/pull/546
 .. _`#515`: https://github.com/airr-community/airr-standards/issues/515
 .. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`#574`: https://github.com/airr-community/airr-standards/pull/574
 .. _`#569`: https://github.com/airr-community/airr-standards/pull/569
 .. _`#549`: https://github.com/airr-community/airr-standards/issues/549
 .. _`#404`: https://github.com/airr-community/airr-standards/pull/404
 .. _`#524`: https://github.com/airr-community/airr-standards/pull/524
+.. _`#347`: https://github.com/airr-community/airr-standards/issues/347
 .. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
 .. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10

@@ -11,9 +11,37 @@ Agenda
 *  **IMPORTANT:** Due to non-synchronized DST switching we will meet
    **one hour earlier** for those people in Europe, but the usual time
    for those in North America.
-*  First agenda point discussing Github issue `#xxx`_
-*  Second agenda point following up on the discussion during
-   `Call  2022-aa`_ regarding Issue `#yyy`_. 
+*  Review of `v1.4 milestone`_ : Goal is to present the v1.4 release at
+   the AIRR VI meeting, discuss and decide what (and what not) to
+   include.
+*  Germline-related objects - open questions:
+
+   * `#562`_
+   * `#590`_
+
+*  Generic ``Contributor`` object: Schema has now multiple data
+   structures that annotate researchers involved in a study and their
+   roles. We should try to consolidate this. (`#552`_)
+*  `Call 2021-08`_ notes: Follow up on ComRepo feedback (also see
+   `Call 2021-12`_), suggested restructuring:
+
+   *  TSV output SHOULD be supported for all data that is commonly
+      represented in tabular structures
+   *  All API endpoints SHOULD return JSON encodings
+   *  For some API endpoints it is possible to request TSV files
+   *  For any endpoints supporting TSV encodings these will be clearly
+      documented in the API Spec and/or Documentation
+   *  Endpoints that do not support TSV can reject TSV requests
+   *  If API endpoint returns a field then the content of that field in
+      JSON and TSV MUST be equivalent
+   *  Bottom line: API Endpoints that are JSON or JSON+TSV should be
+      defined in the spec/docs - the repositories don't get to choose.
+
+*  Cell schema (`#409`_) and associated pull request (`#574`_)
+*  Restarted activity on (`#404`_): Should we try to have a closer
+   integration of the ``Receptor`` object and ``MHCGenotype`` from the
+   Germline schema?
+
 
 -------
 Minutes
@@ -23,20 +51,27 @@ Meta
 ====
 
 *  Date: Mon, 2022-03-21 18:00 UTC
-*  Present: Alice, Bob
-*  Regrets: Eve, Mallory
+*  Present: ...
+*  Regrets: ...
 
 
 Topics
 ======
 
-*  Summary of first agenda point
-*  Summary of second agenda point
+*  ...
+*  ...
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#xxx`: https://github.com/airr-community/airr-standards/issues/xxx
-.. _`#yyy`: https://github.com/airr-community/airr-standards/issues/yyy
-.. _`Call 2022-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2022-aa
+.. _`v1.4 milestone`: https://github.com/airr-community/airr-standards/milestone/4
+.. _`#562`: https://github.com/airr-community/airr-standards/issues/562
+.. _`#590`: https://github.com/airr-community/airr-standards/issues/590
+.. _`#552`: https://github.com/airr-community/airr-standards/issues/552
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`#574`: https://github.com/airr-community/airr-standards/pull/574
+.. _`#404`: https://github.com/airr-community/airr-standards/pull/404
+.. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
+.. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
+
