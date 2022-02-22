@@ -88,7 +88,7 @@ Topics
          between different ``GermlineSet`` records.
       *  In case "temporary labels" are assigned to alleles, these
          labels will - similar to regular gene symbols - be used in
-         for annotation in the ``Rearrangement``.``[vdj]_call`` fields.
+         for annotation in the ``Rearrangement.[vdj]_call``  fields.
       *  There is no coordinated process to increment the
          ``release_version`` of an ``AlleleDescription`` and/or a
          ``GermlineSet``. Users will copy a germline set from a germline
