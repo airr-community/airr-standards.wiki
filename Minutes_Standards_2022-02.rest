@@ -50,26 +50,47 @@ Meta
 ====
 
 *  Date: Mon, 2022-02-21 19:00 UTC
-*  Present: --
+*  Present: Aditi, Adrien, Brian, Christian, Felix, Jason, Jingyun,
+   Scott, William, Ulrik
 *  Regrets: --
 
 
 Topics
 ======
 
-*  Github Actions: No issues so far. Travis is currently disabled, except for the release-1.3 branch, with only ~600 credits remaining.
-*  ``keywords_study`` (`#515`_, `#569`_): I think this can be removed from the agenda - it has been merged...
-*  Ontology update: Basic AIRR Spec based ontology checker working - uses a custom AIRR Spec at the moment so won't work in general (https://github.com/sfu-ireceptor/sandbox/tree/master/ontology-check). Related to `#524`_ discussion.
+*  Github Actions: No issues so far. Travis is currently disabled,
+   except for the release-1.3 branch, with only ~600 credits remaining.
+*  Ontology update: `Basic AIRR specification-based ontology checker`_
+   working, uses a custom AIRR Spec at the moment so it will not work in
+   general. Related to `#524`_ discussion.
 *  We should strive for v1.4 release before AIRR-C Meeting VI:
 
-   *  Set AIRR v1.4 Milestone due date to April 22, which is the Friday before the April CommRepo meeting, so CommRepo has some time to discuss before the AIRR-C meeting.
+   *  Set AIRR v1.4 Milestone due date to April 22, which is the Friday
+      before the April ComRepo meeting, so ComRepo has some time to
+	  discuss before the AIRR-C meeting.
    *  Major v1.4 issue for the ADC is the identifier definitions.
-   *  Everyone please update their issues and pull requests with the correct Project and target Milestone.
-   *  We will review v1.4 Milestone and decide on including in the March Standards WG meeting.
+   *  Everyone please update their issues and pull requests with the
+      correct Project and target Milestone.
+   *  We will review v1.4 Milestone and decide on including in the March
+      Standards WG meeting.
 
 *  Review terminology document by February 25.
+*  ``keywords_study``: PR `#569`_ has been merged.
 
-...
+*  Continuing Germline discussion:
+
+   *  Issue `#559`_:
+
+      *  Multiple version -> no real support in the schema -> use version field of the 
+      *  Should have the label
+      *  Basically you don't. People copy GLS from a GLS repo and put it in their study. Also extended alleles
+         will be considered new alleles and will potentially stay like this before Williams will write more text on this.
+    
+   *  Issue `#562`_
+
+      *  Longer discussion around identifiers
+      *  need both id (for local linking) and references to link out to the originating resource.
+
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -94,3 +115,4 @@ Topics
 .. _`Call 2021-08`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-08
 .. _`Call 2021-12`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-12
 .. _`Call 2021-10`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2021-10
+.. _`Basic AIRR specification-based ontology checker`: https://github.com/sfu-ireceptor/sandbox/tree/master/ontology-check
