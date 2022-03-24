@@ -1,0 +1,45 @@
+.. _standards-call-2022-04:
+
+======================
+Standards Call 2022-04
+======================
+
+------
+Agenda
+------
+
+*  Review draft of WG report for AIRR-C VI meeting
+*  Status of issues for `v1.4 milestone`_
+*  Subject MHC haplotype annotation (`#573`_)
+*  Draft of revised ``Receptor`` object (`#404`_)
+*  Contributor object (`#552`_)
+
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2022-04-18 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v1.4 milestone`: https://github.com/airr-community/airr-standards/milestone/4
+.. _`#573`: https://github.com/airr-community/airr-standards/issues/573
+.. _`#404`: https://github.com/airr-community/airr-standards/pull/404
+.. _`#552`: https://github.com/airr-community/airr-standards/issues/552
+
