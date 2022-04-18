@@ -13,6 +13,7 @@ Agenda
 *  Subject MHC haplotype annotation (`#573`_)
 *  Draft of revised ``Receptor`` object (`#404`_)
 *  Contributor object (`#552`_)
+*  Single cell gene expression (`#409`_, `#574`_)
 
 
 -------
@@ -42,4 +43,5 @@ Topics
 .. _`#573`: https://github.com/airr-community/airr-standards/issues/573
 .. _`#404`: https://github.com/airr-community/airr-standards/pull/404
 .. _`#552`: https://github.com/airr-community/airr-standards/issues/552
-
+.. _`#409`: https://github.com/airr-community/airr-standards/issues/409
+.. _`#574`: https://github.com/airr-community/airr-standards/pull/574
