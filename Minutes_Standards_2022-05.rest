@@ -8,19 +8,29 @@ Standards Call 2022-05
 Agenda
 ------
 
+*  **Note there was no call in May due to the AIRR-C VI meeting**
 *  Election of WG leads (Candidates: Jason, Christian)
 *  Report from AIRR-C VI meeting
 *  Planing for Interval VI
+
    *  Repo / Issue / PR clean-up
    *  Goals for v1.4
    *  Goals for v2.0
    *  Beyond v2.0
+
 *  Commit/PR Guidelines
-   *  One Issue - one PR
-   *  Use the "draft PR" status until PR is feature complete
-   *  PRs should be merged within four weeks after going out of "draft" status
+
+   *  One Issue - one PR (no "tick box" issues")
+   *  Use the "draft PR" status until PR is feature-complete
+   *  Every non-minor PR should be presented at a call to decide whether
+      "draft" status can be removed and PR can be finalized.
+   *  PRs should be merged within four weeks after going out of "draft"
+      status
    *  Every PR should include a commit to the change_log
-*  Is the concept of Schema Extensions (see `#318`_) still worth implementing?
+
+*  Is the concept of Schema Extensions (see `#318`_) still worth
+   implementing?
+
 
 -------
 Minutes
@@ -29,7 +39,7 @@ Minutes
 Meta
 ====
 
-*  Date: Mon, 2022-06-13 18:00 UTC **Note there was no call in May due to the AIRR-C VI meeting**
+*  Date: Mon, 2022-06-13 18:00 UTC
 *  Present: ...
 *  Regrets: ...
 
