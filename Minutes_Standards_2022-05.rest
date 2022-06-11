@@ -11,10 +11,14 @@ Agenda
 *  **Note there was no call in May due to the AIRR-C VI meeting**
 *  Election of WG leads (Candidates: Jason, Christian)
 *  Report from AIRR-C VI meeting
+*  Release of v1.4
+   
+   *  Decide on changelog style and finalize (`#602`_)
+   *  Decide on how much refactoring to do for the R and python packages (`#581`_)
+
 *  Planing for Interval VI
 
    *  Repo / Issue / PR clean-up
-   *  Goals for v1.4
    *  Goals for v2.0
    *  Beyond v2.0
 
@@ -56,4 +60,6 @@ Topics
 
 .. _`#318`: https://github.com/airr-community/airr-standards/pull/318
 .. _`#yyy`: https://github.com/airr-community/airr-standards/issues/yyy
+.. _`#602`: https://github.com/airr-community/airr-standards/pull/602
+.. _`#581`: https://github.com/airr-community/airr-standards/pull/581
 .. _`Call 2022-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2022-aa
