@@ -16,7 +16,7 @@ Agenda
    *  Decide on changelog style and finalize (`#602`_)
    *  Decide on how much refactoring to do for the R and python packages (`#581`_)
 
-*  Planing for Interval VI
+*  Planning for Interval VI
 
    *  Repo / Issue / PR clean-up
    *  Goals for v2.0
