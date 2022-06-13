@@ -35,6 +35,8 @@ Agenda
 *  Is the concept of Schema Extensions (see `#318`_) still worth
    implementing?
 
+*  What is the relationship between schema and API? How to implement schemas?
+
 
 -------
 Minutes
