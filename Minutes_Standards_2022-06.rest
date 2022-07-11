@@ -8,8 +8,15 @@ Standards Call 2022-06
 Agenda
 ------
 
-*  ...
-*  ...
+*  Status of `v1.4 release`_
+*  New issues and PRs
+
+   *  Expected behavior of ``facets`` on array of string (`#617`_)
+   *  Support gzipped rearrangement files (`#618`_)
+   *  Can we deprecate the filter query operators ``is`` and ``not``
+      (`#619`_)
+   *  Embedding AIRR annotations in scanpy/scverse objects (`#620`_)
+
 
 -------
 Minutes
@@ -19,19 +26,41 @@ Meta
 ====
 
 *  Date: Mon, 2022-07-11 18:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Brian, Chaim, Christian, Jingyun, Kira, Ulrik
+*  Regrets: Jason
 
 
 Topics
 ======
 
-*  ...
-*  ...
+*  In general, there was little activity over the last month, as a
+   number of people have been busy with other things. Therefore only
+   brief updates.
+*  `v1.4 release`_: No change, waiting to resolve `#581`_.
+*  `#617`_: Intended behaviour has been clarified, should however still
+   discuss whether arrays of objects are a reasonable structure for
+   within the schema or whether they should be replaced. Will revisit
+   in the next call.
+*  `#618`_: Good feature, should be included in general. However, we
+   need to check whether the R library already handles gzipped input
+   or not, as both libraries should have the same capabilities.
+*  `#619`_: Deferred to ComRepo to clarify whether GDC-compability is
+   a desired feature of the ADC API or not.
+*  `#620`_: Please join the discussion on the scverse repo. Support
+   for HDF5 would come at little costs for us if scverse people would
+   implement support for AIRR Standards. Note that this concerns the
+   use of HDF5 as an on-disk format, although ADC API support for an
+   ``Accept: application/x-hdf5`` header is a conceivable option in the
+   long run.
+
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#xxx`: https://github.com/airr-community/airr-standards/issues/xxx
-.. _`Call 2022-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2022-aa
+.. _`v1.4 release`: https://github.com/airr-community/airr-standards/milestone/4
+.. _`#581`: https://github.com/airr-community/airr-standards/issues/581
+.. _`#617`: https://github.com/airr-community/airr-standards/issues/617
+.. _`#618`: https://github.com/airr-community/airr-standards/pull/618
+.. _`#619`: https://github.com/airr-community/airr-standards/issues/619
+.. _`#620`: https://github.com/airr-community/airr-standards/issues/620
