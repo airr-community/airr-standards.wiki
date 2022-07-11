@@ -46,12 +46,31 @@ Meta
 ====
 
 *  Date: Mon, 2022-06-13 18:00 UTC
-*  Present: ...
+*  Present: Chaim, Brian, Kira, Ulrik, Jason, Christian, Marco
 *  Regrets: ...
 
 
 Topics
 ======
+
+.. ==== Dump Notes from Call ===
+- Christian and Jason re-rconfirmed as Co-Leads
+- AIRR-Meeting Report
+  - Cross-WG activity for Schema vs. API definitions
+  - 
+- 
+  - Dropping support for SRA
+  - Drop recommendation to submit to Genbank
+  - New recommendation to submit to ADC or Geo
+  
+- Roadmap to (and beyond v2.0)
+- #318  
+  https://schematron.com/document/76.html?publicationid=
+  -> move to important
+  -> shelf formalized mechanism for changing "requirement" level.
+.. ==== Dump Notes from Call ===
+
+  
 
 *  ...
 *  ...
