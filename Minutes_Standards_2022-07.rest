@@ -8,6 +8,8 @@ Standards Call 2022-07
 Agenda
 ------
 
+*  **Attention: Meeting link has changed, please use the new one (Zoom)
+   that was circulated via the mailing list.**
 *  Status of `v1.4 release`_
 *  New issues and PRs
 

@@ -47,40 +47,63 @@ Meta
 
 *  Date: Mon, 2022-06-13 18:00 UTC
 *  Present: Chaim, Brian, Kira, Ulrik, Jason, Christian, Marco
-*  Regrets: ...
 
 
 Topics
 ======
 
-.. ==== Dump Notes from Call ===
-- Christian and Jason re-rconfirmed as Co-Leads
-- AIRR-Meeting Report
-  - Cross-WG activity for Schema vs. API definitions
-  - 
-- 
-  - Dropping support for SRA
-  - Drop recommendation to submit to Genbank
-  - New recommendation to submit to ADC or Geo
-  
-- Roadmap to (and beyond v2.0)
-- #318  
-  https://schematron.com/document/76.html?publicationid=
-  -> move to important
-  -> shelf formalized mechanism for changing "requirement" level.
-.. ==== Dump Notes from Call ===
 
-  
+*  Christian and Jason re-elected as Co-Leads
+*  AIRR-Meeting Report:
 
-*  ...
-*  ...
+   *  Cross-WG activity for Schema vs. API definitions: How to implement
+      germline schema as an API, which endpoints, etc? Is germline part
+      of the ADC API (currently no)? Which other groups need to be
+      involved here? GLBD and/or Software? This is clearly a v2.0 issue.
+	  Push discussion to next meeting - reach out to other WGs.
+   *  Changes in support for SRA submission (also v2.0 issue):
+      *  Deprecate SRA support for MiAIRR metadata. Refer people to
+         CEDAR to submit MiAIRR metadata.
+      *  Drop recommendation to submit to Genbank
+      *  Add new recommendation to submit to ADC or Geo
+
+*  v1.4 release
+
+   *  Finish `#581`_. Jason will try to finishing R package over the
+      next weeks.
+   *  Will use old style for changelog (`#602`_).  Everyone edit and we
+      are good to go.
+
+*  Roadmap to (and beyond) v2.0
+
+   *  Consensus of 4 people (low attendance for this meeting)
+   *  General goal is to hit an end point of the AIRR Schema development
+      (for the time being) with v2.1
+   *  Focus on one PR at a time, do not let PRs linger around for more
+      than between calls
+   *  Older v2.0 todo list in `#305`_
+   *  Will update CONTRIBUTING with new strategy
+
+*  Schema extensions (`#318`_): Decided to shelf the use of a formalized
+   mechanism to change requirement levels based on the values of other
+   fields. The fields in question (``region``, ``country`` and
+   ``ethnicity`` should be included in the general schema an set to
+   a requirement level of ``important``. If we re-visit this issue at
+   any point, we should have a look at the `Extension Schema`_.
+  
+*  New discussion: It's hard to contribute to the WG as there are lots
+   of things with a rather long history. This results in high complexity
+   and occasional confusion. Can we document our way out of this? Have
+   a "quick start" manual? Maybe collect bullet points of pain points?
+
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
+.. _`#305`: https://github.com/airr-community/airr-standards/issues/305
 .. _`#318`: https://github.com/airr-community/airr-standards/pull/318
-.. _`#yyy`: https://github.com/airr-community/airr-standards/issues/yyy
 .. _`#602`: https://github.com/airr-community/airr-standards/pull/602
 .. _`#581`: https://github.com/airr-community/airr-standards/pull/581
 .. _`Call 2022-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2022-aa
+.. _`Extension Schema`: https://schematron.com/document/76.html
