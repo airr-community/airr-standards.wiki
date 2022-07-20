@@ -28,8 +28,7 @@ Agenda
    *  Use the "draft PR" status until PR is feature-complete
    *  Every non-minor PR should be presented at a call to decide whether
       "draft" status can be removed and PR can be finalized.
-   *  PRs should be merged within four weeks after going out of "draft"
-      status
+   *  PRs should be merged within four weeks after going out of "draft" status
    *  Every PR should include a commit to the change_log
 
 *  Is the concept of Schema Extensions (see `#318`_) still worth
@@ -60,8 +59,9 @@ Topics
       germline schema as an API, which endpoints, etc? Is germline part
       of the ADC API (currently no)? Which other groups need to be
       involved here? GLBD and/or Software? This is clearly a v2.0 issue.
-	  Push discussion to next meeting - reach out to other WGs.
-   *  Changes in support for SRA submission (also v2.0 issue):
+      Push discussion to next meeting - reach out to other WGs.
+   *  Changes in support for SRA submission (also v2.0 issue)
+
       *  Deprecate SRA support for MiAIRR metadata. Refer people to
          CEDAR to submit MiAIRR metadata.
       *  Drop recommendation to submit to Genbank
