@@ -11,6 +11,9 @@ Agenda
 *  **Attention**: Meeting link has changed, please use the new one (Zoom)
    that was circulated via the mailing list.
 *  Status of `v1.4 release`_
+
+   *  PR Germline lang (`#581`_)
+
 *  New issues and PRs
 
    *  Behavior of API queries on nested objects (`#623`_)
@@ -51,6 +54,7 @@ Topics
 .. ======================================================================
 
 .. _`v1.4 release`: https://github.com/airr-community/airr-standards/milestone/4
+.. _`#581`: https://github.com/airr-community/airr-standards/pull/581
 .. _`#623`: https://github.com/airr-community/airr-standards/issues/623
 .. _`#624`: https://github.com/airr-community/airr-standards/issues/624
 .. _`#617`: https://github.com/airr-community/airr-standards/issues/617
