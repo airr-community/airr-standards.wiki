@@ -8,8 +8,8 @@ Standards Call 2022-07
 Agenda
 ------
 
-*  **Attention: Meeting link has changed, please use the new one (Zoom)
-   that was circulated via the mailing list.**
+*  **Attention**: Meeting link has changed, please use the new one (Zoom)
+   that was circulated via the mailing list.
 *  Status of `v1.4 release`_
 *  New issues and PRs
 
@@ -21,7 +21,7 @@ Agenda
    *  Expected behavior of ``facets`` on array of string (`#617`_)
    *  Support gzipped rearrangement files (`#618`_): This has now
       been complemented by `#622`_, which introduces the same type
-	  of support for R.
+      of support for R.
    *  Can we deprecate the filter query operators ``is`` and ``not``
       (`#619`_)
    *  Embedding AIRR annotations in scanpy/scverse objects (`#620`_)
