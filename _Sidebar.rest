@@ -5,7 +5,6 @@ Agenda Next Call
 ----------------
 
 *  `Standards Call 2022-09 <Minutes_Standards_2022-09>`_
-*  `Standards Call 2022-08 <Minutes_Standards_2022-08>`_
 
 
 Minutes 2022
