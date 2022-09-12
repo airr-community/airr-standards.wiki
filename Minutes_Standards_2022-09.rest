@@ -12,6 +12,7 @@ Agenda
    with Labor Day in North America.
 *  **Attention 2**: Meeting link has changed, please use the new one
    (Zoom) that was circulated via the mailing list.
+*  Review v1.4 announcement text.
 *  Road to v2.0 ( `v2.0 release`_).
 *  Fix ADC API spec references in v1.4.1 so they refer to v1.4.1. 
 *  Relationship between standards and ADC API. Versioning, standards compliance rules, maintenance, etc.
