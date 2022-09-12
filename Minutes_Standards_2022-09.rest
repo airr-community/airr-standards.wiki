@@ -12,7 +12,7 @@ Agenda
    with Labor Day in North America.
 *  **Attention 2**: Meeting link has changed, please use the new one
    (Zoom) that was circulated via the mailing list.
-*  Road to v2.0 (_`v2.0 release`).
+*  Road to v2.0 ( `v2.0 release`_).
 *  Relationship between standards and ADC API. Versioning, standards compliance rules, maintenance, etc.
 
 -------
