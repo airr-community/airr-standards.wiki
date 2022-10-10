@@ -12,7 +12,7 @@ Agenda
 *  Relationship between standards and ADC API. Versioning, standards
    compliance rules, maintenance, etc. Will wait for input
    from ComRepo WG first.
-*  Road to v2.0 ( `v2.0 release`_). Housekeeping to get started with v2.0.
+*  Road to v2.0 (`v2.0 release`_). Housekeeping to get started with v2.0.
 
 -------
 Minutes
