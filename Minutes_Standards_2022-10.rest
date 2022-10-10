@@ -28,6 +28,8 @@ Meta
 Topics
 ======
 
+*  Exec update will focus on v1.4 release, WG endpoint at v2.1, and 
+   upcoming manuscript.
 *  The final three meetings of 2022 with take place on Oct 10, Nov 7 and
    Dec 5, to avoid various holidays. We will re-synchronize with our
    original schedule in January (Jan 23).
