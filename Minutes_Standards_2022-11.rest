@@ -1,0 +1,38 @@
+.. _standards-call-2022-11:
+
+======================
+Standards Call 2022-11
+======================
+
+------
+Agenda
+------
+
+*  Road to v2.0 (`v2.0 release`_). Housekeeping to get started with v2.0.
+*  Relationship between standards and ADC API. Versioning, standards
+   compliance rules, maintenance, etc. Will wait for input
+   from ComRepo WG first.
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2022-11-07 19:00 UTC
+*  Present: ...
+
+
+Topics
+======
+
+*  The final meeting of 2022 with take place on Dec 5. 
+   We will re-synchronize with our original schedule in January (Jan 23).
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v2.0 release`: https://github.com/airr-community/airr-standards/milestone/2
