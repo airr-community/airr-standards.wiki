@@ -10,7 +10,7 @@ Agenda
 
 *  Review bugs and other issues for `v1.4.2`_ patch release.
 *  HDF5 format discussion in `#664`_.
-*  What's up with PR `#666`_? It was opened and closed without comment. Related to `#652_`?
+*  What's up with PR `#666`_? It was opened and closed without comment. Related to `#652`_?
 
 -------
 Minutes
