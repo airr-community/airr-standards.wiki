@@ -27,8 +27,8 @@ Meta
 Topics
 ======
 
-*  Summary of first agenda point
-*  Summary of second agenda point
+*  `#664`_: No action items for us.
+*  `#666`_: No action items. Probably accidental.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
