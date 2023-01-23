@@ -27,6 +27,7 @@ Meta
 Topics
 ======
 
+*  Walked through all v1.4.2 release issues. Comments are in each individual issue.
 *  `#664`_: No action items for us.
 *  `#666`_: No action items. Probably accidental.
 
