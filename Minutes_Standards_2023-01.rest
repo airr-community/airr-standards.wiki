@@ -8,9 +8,7 @@ Standards Call 2023-01
 Agenda
 ------
 
-*  First agenda point discussing Github issue `#xxx`_
-*  Second agenda point following up on the discussion during
-   `Call  2023-aa`_ regarding Issue `#yyy`_.
+*  Review bugs and other issues for `#v1.4.2`_ patch release.
 
 -------
 Minutes
@@ -34,6 +32,6 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#xxx`: https://github.com/airr-community/airr-standards/issues/xxx
+.. _`#v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
 .. _`#yyy`: https://github.com/airr-community/airr-standards/issues/yyy
 .. _`Call 2023-aa`: https://github.com/airr-community/airr-standards/wiki/Minutes_Standards_2023-aa
