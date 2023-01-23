@@ -8,7 +8,7 @@ Standards Call 2023-01
 Agenda
 ------
 
-*  Review bugs and other issues for `#v1.4.2`_ patch release.
+*  Review bugs and other issues for `v1.4.2`_ patch release.
 
 -------
 Minutes
