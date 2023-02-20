@@ -1,0 +1,37 @@
+.. _standards-call-2023-02:
+
+======================
+Standards Call 2023-02
+======================
+
+------
+Agenda
+------
+
+*  Review bugs and other issues for `v1.4.2`_ patch release. Piling schema changes into PR #674.
+*  Does IARC/OGRDB need an x-airr attribute for custom nullable/required flags (`#664`_).
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2023-02-20 19:00 UTC
+*  Present: Jason, ...
+*  Regrets: 
+
+
+Topics
+======
+
+*  Action items...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
+.. _`#663`: https://github.com/airr-community/airr-standards/issues/664
+.. _`#675`: https://github.com/airr-community/airr-standards/pull/674
