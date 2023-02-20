@@ -34,4 +34,4 @@ Topics
 
 .. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
 .. _`#664`: https://github.com/airr-community/airr-standards/issues/664
-.. _`#675`: https://github.com/airr-community/airr-standards/pull/674
+.. _`#674`: https://github.com/airr-community/airr-standards/pull/674
