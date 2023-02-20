@@ -9,7 +9,7 @@ Agenda
 ------
 
 *  Review bugs and other issues for `v1.4.2`_ patch release. Piling schema changes into PR `#674`_).
-*  Does IARC/OGRDB need an x-airr attribute for custom nullable/required flags (`#664`_).
+*  Does IARC/OGRDB need an x-airr attribute for custom nullable/required flags (`#663`_).
 
 -------
 Minutes
@@ -33,5 +33,5 @@ Topics
 .. ======================================================================
 
 .. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
-.. _`#664`: https://github.com/airr-community/airr-standards/issues/664
+.. _`#663`: https://github.com/airr-community/airr-standards/issues/664
 .. _`#674`: https://github.com/airr-community/airr-standards/pull/674
