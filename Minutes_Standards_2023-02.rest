@@ -9,8 +9,8 @@ Agenda
 ------
 
 *  Review bugs and other issues for `v1.4.2`_ patch release. Piling schema changes into PR `#674`_.
-*  Does IARC/OGRDB need an x-airr attribute for custom nullable/required flags: `#663`_.
-*  Decide on Subject.sex values: `#670`_.
+*  Does IARC/OGRDB need an x-airr attribute for custom nullable/required flags? See `#663`_.
+*  Decide on Subject.sex values in `#670`_.
 
 -------
 Minutes
