@@ -16,11 +16,6 @@ Agenda
 Minutes
 -------
 
-* Reviewed content and issues associated with PR `#674`_. 
-* Decided to de-nest Receptor.reactivity_measurements `#677`_.
-* We will need to discuss `#663`_ with GLDB to move forward, including clarifying how best to have the various Germline schema be integrated into the data model without being required.
-* A question was raised as to whether or not we need to clarify the contribution criteria and contributor licensing for the repository/schema/packages w.r.t. maintaining the original AIRR Standards WG ownership and licensing.
-
 Meta
 ====
 
@@ -32,7 +27,11 @@ Meta
 Topics
 ======
 
-*  Action items...
+
+*  Reviewed content and issues associated with PR `#674`_. 
+*  Decided to de-nest Receptor.reactivity_measurements `#677`_.
+*  We will need to discuss `#663`_ with GLDB to move forward, including clarifying how best to have the various Germline schema be integrated into the data model without being required.
+*  A question was raised as to whether or not we need to clarify the contribution criteria and contributor licensing for the repository/schema/packages w.r.t. maintaining the original AIRR Standards WG ownership and licensing.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
