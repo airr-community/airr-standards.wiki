@@ -37,4 +37,4 @@ Topics
 .. _`#674`: https://github.com/airr-community/airr-standards/pull/674
 .. _`#680`: https://github.com/airr-community/airr-standards/pull/680
 .. _`#652`: https://github.com/airr-community/airr-standards/issues/652
-.. _`#677`: https://github.com/airr-community/airr-standards/issues/677
+.. _`#667`: https://github.com/airr-community/airr-standards/issues/667
