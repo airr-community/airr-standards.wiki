@@ -1,0 +1,38 @@
+.. _standards-call-2023-02:
+
+======================
+Standards Call 2023-02
+======================
+
+------
+Agenda
+------
+
+*  Review bugs and other issues for `v1.4.2`_ patch release. Piling schema changes into PR `#674`_.
+*  Discuss `#663`_, including clarifying how best to have the various Germline schema be integrated into the data model without being required and whether IARC/OGRDB needs an x-airr attribute for custom nullable/required flags?
+*  Do we need to clarify the contribution criteria and licensing?
+
+-------
+Minutes
+-------
+
+*  Decision.
+
+Meta
+====
+
+*  Date: Mon, 2023-03-19 18:00 UTC
+*  Present: ..
+*  Regrets: ..
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
+.. _`#663`: https://github.com/airr-community/airr-standards/issues/663
+.. _`#674`: https://github.com/airr-community/airr-standards/pull/674
+.. _`#670`: https://github.com/airr-community/airr-standards/issues/670
+.. _`#677`: https://github.com/airr-community/airr-standards/issues/677
+
