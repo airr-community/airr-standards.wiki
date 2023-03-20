@@ -20,13 +20,13 @@ Meta
 ====
 
 *  Date: Mon, 2023-03-19 18:00 UTC
-*  Present: ..
-*  Regrets: ..
+*  Present: Brian, Chaim, Christian, Jason, Kira, William, Ulrik
+*  Regrets: 
 
 Topics
 ======
 
-*  Action item...
+*  `#663`_: 
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
