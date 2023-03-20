@@ -27,7 +27,6 @@ Meta
 Topics
 ======
 
-
 *  Reviewed content and issues associated with PR `#674`_. 
 *  Decided to de-nest Receptor.reactivity_measurements `#677`_.
 *  We will need to discuss `#663`_ with GLDB to move forward, including clarifying how best to have the various Germline schema be integrated into the data model without being required.
