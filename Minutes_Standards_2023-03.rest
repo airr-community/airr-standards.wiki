@@ -16,8 +16,6 @@ Agenda
 Minutes
 -------
 
-*  Decision.
-
 Meta
 ====
 
@@ -25,6 +23,10 @@ Meta
 *  Present: ..
 *  Regrets: ..
 
+Topics
+======
+
+*  Action item...
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
