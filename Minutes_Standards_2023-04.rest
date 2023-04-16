@@ -10,6 +10,7 @@ Agenda
 
 *  Review PR `#680`_, addressing `#663`_ and `#667`_.
 *  Review bugs and other issues for `v1.4.2`_ patch release (`#674`_).
+*  Should we switch our schema validator (`#668`_)?
 *  Do we need to clarify the contribution criteria and licensing?
 
 -------
@@ -35,8 +36,8 @@ Topics
 .. ======================================================================
 
 .. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
-.. _`#663`: https://github.com/airr-community/airr-standards/issues/663
 .. _`#674`: https://github.com/airr-community/airr-standards/pull/674
 .. _`#680`: https://github.com/airr-community/airr-standards/pull/680
-.. _`#652`: https://github.com/airr-community/airr-standards/issues/652
+.. _`#663`: https://github.com/airr-community/airr-standards/issues/663
 .. _`#667`: https://github.com/airr-community/airr-standards/issues/667
+.. _`#668`: https://github.com/airr-community/airr-standards/issues/668
