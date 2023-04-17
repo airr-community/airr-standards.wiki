@@ -11,8 +11,16 @@ Agenda
 *  Review PR `#680`_, addressing `#663`_ and `#667`_.
 *  Review bugs and other issues for `v1.4.2`_ patch release (`#674`_).
 *  Should we switch our schema validator (`#668`_)?
-*  Do we need to clarify the contribution criteria and licensing?
+*  Do we need to clarify the contribution criteria and licensing? 
+   What is the process around contributing?
 *  Review `#687`_ (airr-js package).
+*  Review `#683`_ and `#685`_.
+*  Can we add a miairr_compliant flag? This would be a boolean which 
+   determine if an AIRR data object needs to match the miairr criteria.
+*  Thoughts around creating an official AIRR compliant AnnData object? 
+   Sciverse have recently introduced the official AIRR compliant format 
+   for Rearrangements data. But is there any thoughts about extending 
+   this to Repertoire metadata?
 
 -------
 Minutes
@@ -39,6 +47,8 @@ Topics
 .. _`v1.4.2`: https://github.com/airr-community/airr-standards/milestone/8
 .. _`#674`: https://github.com/airr-community/airr-standards/pull/674
 .. _`#680`: https://github.com/airr-community/airr-standards/pull/680
+.. _`#683`: https://github.com/airr-community/airr-standards/pull/683
+.. _`#685`: https://github.com/airr-community/airr-standards/pull/685
 .. _`#663`: https://github.com/airr-community/airr-standards/issues/663
 .. _`#667`: https://github.com/airr-community/airr-standards/issues/667
 .. _`#668`: https://github.com/airr-community/airr-standards/issues/668
