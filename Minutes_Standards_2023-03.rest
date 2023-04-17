@@ -26,7 +26,12 @@ Meta
 Topics
 ======
 
-*  `#663`_: 
+*  `#663`_: Suggested fix is to change the template code to default enums 
+   to empty string for type string. Fall back to the first value if that 
+   doesn’t work. We also need to understand use case for validating template 
+   file. We can use the miairr attribute as is to clarify nullable status 
+   w.r.t. IARC with miarr.default = defined, essential = required/non-nullable, 
+   and important = required/nullable.
 *  `#667`_: By default, objects within the schema do not contain objects
    on their own (this is a consensus on style, not a hard requirement by
    the schema). This is currently not met by some Germline object (and
