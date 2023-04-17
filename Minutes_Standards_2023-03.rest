@@ -36,6 +36,12 @@ Topics
    on their own (this is a consensus on style, not a hard requirement by
    the schema). This is currently not met by some Germline object (and
    a couple of other ones, e.g. ontology.top_node). Should be fixed.
+*  Leave documented_alleles, undocumented_alleles and deleted_genes separate. 
+   Rename undocumented_alleles.allele_name to label (likely in v2.0).
+*  We can denest Subject.genotype (move receptor/mhc up). Questions are 
+   outstanding as to whether this should be an array and whether the genotype 
+   should live in Repertoire instead of Subset. We will have to wait until v2.0 
+   to address these as they will break compatibility for iReceptor. 
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
