@@ -36,9 +36,18 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
-
+*  Discussed `#680`_ and made notes in the ticket. 
+   Should be fine to merge in after addressing the ticket comments.
+*  For `#685`_, rename `GenotypeSets` to `SubjectGenotype`. 
+   Okay to merge in for v1.4.2 after testing on iReceptor, with the 
+   understanding that the long term solution will differ.
+*  A request was made from Comms to presentation on AIRR Standards for
+   this event: https://www.antibodysociety.org/the-airr-community/meetings/airr-community-special-event-2023-zooming-in-to-the-community-ii/
+   Can we reply in 1-2 week?
+*  Can we add a validation bypass flag to the python library reader?
+   A PR will be submitted for discussion.
+*  An AIRR compliant AnnData object is out of scope for the WG, but
+   we are happy to help.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
