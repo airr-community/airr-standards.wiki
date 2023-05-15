@@ -46,8 +46,8 @@ Topics
    Can we reply in 1-2 week?
 *  Can we add a validation bypass flag to the python library reader?
    A PR will be submitted for discussion.
-*  An AIRR compliant AnnData object is out of scope for the WG, but
-   we are happy to help.
+*  An AIRR compliant AnnData object is and implementation and therefore 
+   out of scope for the WG, but we are happy to help.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
