@@ -22,7 +22,7 @@ Meta
 ====
 
 *  Date: Mon, 2023-05-15 18:00 UTC
-*  Present: Jason, Christian, Brian, William, Chaim, Kira
+*  Present: Jason, Christian, Brian, William, Chaim, Kira, Felix
 *  Regrets: Ulrik
 
 Topics
