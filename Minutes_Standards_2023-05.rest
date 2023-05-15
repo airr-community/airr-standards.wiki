@@ -9,7 +9,6 @@ Agenda
 ------
 
 *  Review bugs and other issues for `v1.4.2`_ patch release (`#674`_, `#685`_, `#680`_).
-*  Should we switch our schema validator (`#668`_)?
 *  Review `#687`_ (airr-js package).
 
 -------
