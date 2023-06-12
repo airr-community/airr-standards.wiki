@@ -4,7 +4,7 @@ Contents
 Agenda Next Call
 ----------------
 
-*  `Standards Call 2023-05 <Minutes_Standards_2023-06>`_
+*  `Standards Call 2023-06 <Minutes_Standards_2023-06>`_
 
 Minutes 2023
 ------------
