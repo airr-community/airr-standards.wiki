@@ -8,7 +8,7 @@ Standards Call 2023-06
 Agenda
 ------
 
-*  Update on final `v1.4.2`_ PRs: `#685`_, `#695`_, `#694`_.
+*  Update on final `v1.4.2`_ PRs: `#694`_.
 *  Verify list of fields that can be modified for `#673`_.
 *  Review `#687`_ (airr-js package).
 *  Time for the v1.4.2 / v1.5.0 release?
