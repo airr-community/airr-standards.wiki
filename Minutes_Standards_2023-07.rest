@@ -20,14 +20,16 @@ Meta
 ====
 
 *  Date: Mon, 2023-07-11 18:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Brian, Chaim, Christian, Felix, Jason, Kira
+*  Regrets: none
 
 Topics
 ======
 
-*  ...
-* ...
+* Will skip v1.4.2 and move to v1.5 directly. Renamed the Github milestone accordingly.
+* Reviewed all issues assigned to the v1.5 milestone, concluded that all currently assigned
+  to this milestone can be addressed in short time scale.
+* Moved JS package (`#687`_) to v2.0
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
