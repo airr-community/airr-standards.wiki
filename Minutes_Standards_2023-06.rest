@@ -27,8 +27,13 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
+*  `#694`_ was merged.
+*  We need to check whether `#687`_ would be ready for v1.5 (immediate release).
+   If not, push it to v2.0.
+*  Check by email if we are ready for a v1.5 release (all current changes)
+   or whether we need to do a v1.4.2 
+   (patch release excluding Subject and Repertoire changes).
+*  We will start mercilessly closing stale issues.
 
 
 .. ======================================================================
