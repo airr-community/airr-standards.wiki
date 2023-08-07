@@ -19,14 +19,15 @@ Meta
 ====
 
 *  Date: Mon, 2023-08-07 18:00 UTC
-*  Present: ...,
-*  Regrets: ...,
+*  Present: Jason, Christian, Ulrik, Brian
+*  Regrets: none
 
 Topics
 ======
 
-* ...
-* ...
+* We are on track to wrap up the final issues this week and begin the v1.5 release process.
+* CellExpression.property_type will be added to v1.5.
+* Release process, starting with changelog PR, will begin over email between meetings.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
