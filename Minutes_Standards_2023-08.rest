@@ -33,4 +33,4 @@ Topics
 .. ======================================================================
 
 .. _`v1.5.0`: https://github.com/airr-community/airr-standards/milestone/8
-.. _`#670`: https://github.com/airr-community/airr-standards/pull/700
+.. _`#700`: https://github.com/airr-community/airr-standards/pull/700
