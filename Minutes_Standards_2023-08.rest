@@ -9,7 +9,7 @@ Agenda
 ------
 
 *  Move forward with `v1.5.0`_ release.
-*  `CellExpression.property_type` discussion (`#700`_)
+*  CellExpression.property_type discussion (`#700`_)
 
 -------
 Minutes
