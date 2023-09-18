@@ -8,7 +8,8 @@ Standards Call 2023-09
 Agenda
 ------
 
-*  AIRR-C Meeting September 20
+*  AIRR-C Meeting September 20.
+*  The Road to 2.0.
 
 -------
 Minutes
