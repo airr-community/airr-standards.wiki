@@ -8,8 +8,8 @@ Standards Call 2023-09
 Agenda
 ------
 
-*  AIRR-C Meeting September 20.
-*  The Road to 2.0.
+*  AIRR-C Meeting Wed, 2023-09-20
+*  The Road to v2.0
 
 -------
 Minutes
@@ -19,13 +19,19 @@ Meta
 ====
 
 *  Date: Mon, 2023-09-18 18:00 UTC
-*  Present: ..., ...
-*  Regrets: Ulrik
+*  Present: Chaim, Christian, Kira
+*  Regrets: Ulrik, Jason, Brian
 
 Topics
 ======
 
-* ...
+*  AIRR-C meeting:
+   *  Topics to talk about:  v1.5 release, upcoming v2.0, maintenance
+      after the next AIRR-C meeting in June 2024.
+
+*  Path to v2.0
+   *  Collect issues and PRs until the next meeting that should go into v2.0
+   *  At the next meeting triage the current PRs 
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
