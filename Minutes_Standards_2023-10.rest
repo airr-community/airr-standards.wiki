@@ -1,0 +1,34 @@
+.. _standards-call-2023-10:
+
+======================
+Standards Call 2023-10
+======================
+
+------
+Agenda
+------
+
+*  Triage the current PRs 
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2023-10-16 18:00 UTC
+*  Present: ...,
+*  Regrets: ...,
+
+Topics
+======
+
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v1.5.0`: https://github.com/airr-community/airr-standards/milestone/8
+.. _`#700`: https://github.com/airr-community/airr-standards/pull/700
