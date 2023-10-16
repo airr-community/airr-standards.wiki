@@ -25,6 +25,7 @@ Topics
 ======
 
 *  Reviewed all v2 PRs. Comments are in GitHub.
+*  Long term strategy for WG shutdown, standards maintenance, and ADC API schemas to be discussed.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
