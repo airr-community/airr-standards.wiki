@@ -18,13 +18,13 @@ Meta
 ====
 
 *  Date: Mon, 2023-10-16 18:00 UTC
-*  Present: ...,
+*  Present: Jason, Christian, Chaim, Ivana
 *  Regrets: Brian, Ulrik
 
 Topics
 ======
 
-*  ...
+*  Reviewed all v2 PRs. Comments are in GitHub.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
