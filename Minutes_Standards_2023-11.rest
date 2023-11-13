@@ -1,0 +1,35 @@
+.. _standards-call-2023-11:
+
+======================
+Standards Call 2023-11
+======================
+
+------
+Agenda
+------
+
+*  Open
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2023-11-13 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+*  Reviewed all v2 PRs. Comments are in GitHub.
+*  Long term strategy for WG shutdown, standards maintenance, and ADC API schemas to be discussed.
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`v1.5.0`: https://github.com/airr-community/airr-standards/milestone/8
+.. _`#700`: https://github.com/airr-community/airr-standards/pull/700
