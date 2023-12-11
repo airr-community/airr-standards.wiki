@@ -50,8 +50,8 @@ Topics
 .. ======================================================================
 
 .. _`v1.5.0`: https://github.com/airr-community/airr-standards/milestone/8
-.. _`#735`: https://github.com/airr-community/airr-standards/issue/735
-.. _`#733`: https://github.com/airr-community/airr-standards/issue/733
-.. _`#730`: https://github.com/airr-community/airr-standards/issue/730
-.. _`#704`: https://github.com/airr-community/airr-standards/issue/704
+.. _`#735`: https://github.com/airr-community/airr-standards/issues/735
+.. _`#733`: https://github.com/airr-community/airr-standards/issues/733
+.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#704`: https://github.com/airr-community/airr-standards/issues/704
 .. _`#705`: https://github.com/airr-community/airr-standards/pull/705
