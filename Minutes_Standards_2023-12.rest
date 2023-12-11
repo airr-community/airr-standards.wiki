@@ -8,9 +8,10 @@ Standards Call 2023-12
 Agenda
 ------
 
-* `#735`_: `Diagnosis` object
-* `#733`_: CellExpression property_type
+* `#735`_: Time points in ``Diagnosis`` object
+* `#733`_: ``CellExpression`` property_type
 * `#730`_: Structure of AIRR Docs
+* `#704`_: Updates to ``Receptor`` object
 
 -------
 Minutes
