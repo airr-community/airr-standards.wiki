@@ -8,7 +8,9 @@ Standards Call 2023-12
 Agenda
 ------
 
-*  TBD
+* `#735`_: `Diagnosis` object
+* `#733`_: CellExpression property_type
+* `#730`_: Structure of AIRR Docs
 
 -------
 Minutes
@@ -17,18 +19,38 @@ Minutes
 Meta
 ====
 
-*  Date: Mon, 2023-12-11 18:00 UTC
-*  Present: ..., ...
-*  Regrets: Jason, Chaim, ...
+*  Date: Mon, 2023-12-11 19:00 UTC
+*  Present: Brian, Christian
+*  Regrets: Jason, Chaim
 
 Topics
 ======
 
-*  ...
+*  `#735`_: The current system is indeed not well suited for more
+   complex studies. Should have a look at the way how IEDB describes
+   this kind of information in their database, it is obvious that this
+   is something that people have thought about before, don't need to
+   reinvent things.
+*  `#733`_: Leave the field as it is, i.e. free text with suggested
+   keywords. This is clearly not perfect, but better than having a 
+   solution which is more formalized but less flexible.
+*  `#730`_: Discuss again in January, potential strategy for v2.0 might
+   be to complete the Docs first in terms of content and then have a
+   look at a meaningful and consistent structure for the individual
+   sections.
+*  `#704`_: Associated PR `#705`_ looks good in general. Some miniscule
+   clarification in the description of `Cell`.`reactivity_measurement`
+   is still needed, otherwise this will be put up for a final discussion
+   in the next call.
+*  Happy holidays, see you next year!
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
 .. _`v1.5.0`: https://github.com/airr-community/airr-standards/milestone/8
-.. _`#700`: https://github.com/airr-community/airr-standards/pull/700
+.. _`#735`: https://github.com/airr-community/airr-standards/issue/735
+.. _`#733`: https://github.com/airr-community/airr-standards/issue/733
+.. _`#730`: https://github.com/airr-community/airr-standards/issue/730
+.. _`#704`: https://github.com/airr-community/airr-standards/issue/704
+.. _`#705`: https://github.com/airr-community/airr-standards/pull/705
