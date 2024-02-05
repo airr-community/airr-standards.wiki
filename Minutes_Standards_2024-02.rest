@@ -27,8 +27,7 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
+*  Comments in individual issues.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
