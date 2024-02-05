@@ -10,6 +10,7 @@ Agenda
 
 * `#730`_ and `#745`_: Structure of AIRR Docs
 * `#705`_: Updates to ``Receptor`` object
+* `#741`_: Discuss draft of a ``Contributor`` record
 
 -------
 Minutes
@@ -37,3 +38,4 @@ Topics
 .. _`#745`: https://github.com/airr-community/airr-standards/issues/745
 .. _`#704`: https://github.com/airr-community/airr-standards/issues/704
 .. _`#705`: https://github.com/airr-community/airr-standards/pull/705
+.. _`#741`: https://github.com/airr-community/airr-standards/pull/741
