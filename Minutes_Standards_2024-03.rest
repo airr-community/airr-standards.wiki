@@ -9,6 +9,7 @@ Agenda
 ------
 
 * Lineage schema (Related issues `#378`_, `#333`_)
+* General ``DataProcessing`` for v2.0? (`#313`_)
 * Discussion ``Contributor`` record (`#741`_)
 * Structure of AIRR Docs (`#730`_, `#745`_)
 
@@ -37,6 +38,7 @@ Topics
 
 .. _`#378`: https://github.com/airr-community/airr-standards/issues/378
 .. _`#333`: https://github.com/airr-community/airr-standards/issues/333
+.. _`#313`: https://github.com/airr-community/airr-standards/issues/333
 .. _`#741`: https://github.com/airr-community/airr-standards/pull/741
 .. _`#730`: https://github.com/airr-community/airr-standards/issues/730
 .. _`#745`: https://github.com/airr-community/airr-standards/issues/745
