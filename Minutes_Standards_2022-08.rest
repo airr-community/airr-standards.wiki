@@ -45,12 +45,13 @@ Meta
 Topics
 ======
 
-*  #623: Continue as [discussed](https://github.com/airr-community/airr-standards/issues/623#issuecomment-1214496963), document behavior
+*  #623: Continue as `discussed`_, document behavior
 *  #624: Needs documentation
 *  #618/#622: Accepted / will merge after #581 is in
 *  Shift next call by one week to 2022-09-12 to avoid Labor Day in North
    America
 
+.. _`discussed`: https://github.com/airr-community/airr-standards/issues/623#issuecomment-1214496963
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
