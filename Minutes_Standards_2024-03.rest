@@ -8,10 +8,12 @@ Standards Call 2024-03
 Agenda
 ------
 
+* General discussion: When are we "done" and what is a realistic timeline for this?
 * Lineage schema (Related issues `#378`_, `#333`_)
 * Update ``DataProcessing`` for v2.0? (`#313`_, `#434`_, `#453`_)
 * Discussion ``Contributor`` record (`#741`_)
 * Structure of AIRR Docs (`#730`_, `#745`_)
+* New ``Event`` record and its embedding in the Schema (`#749`_)
 
 
 -------
@@ -44,3 +46,4 @@ Topics
 .. _`#741`: https://github.com/airr-community/airr-standards/pull/741
 .. _`#730`: https://github.com/airr-community/airr-standards/issues/730
 .. _`#745`: https://github.com/airr-community/airr-standards/issues/745
+.. _`#749`: https://github.com/airr-community/airr-standards/issues/749
