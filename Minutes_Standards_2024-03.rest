@@ -15,6 +15,7 @@ Agenda
 * Update ``DataProcessing`` for v2.0? (`#313`_, `#434`_, `#453`_; Related: `#578`_)
 * Structure of AIRR Docs (`#730`_, `#745`_), See pull request (`#763`_)
 * New ``Event`` record and its embedding in the Schema (`#749`_)
+* Manifest schema (`#548`_).
 
 
 -------
@@ -70,3 +71,4 @@ Topics
 .. _`#768`: https://github.com/airr-community/airr-standards/issues/768
 .. _`#763`: https://github.com/airr-community/airr-standards/pull/763
 .. _`#775`: https://github.com/airr-community/airr-standards/issues/775
+.. _`#548`: https://github.com/airr-community/airr-standards/pull/548
