@@ -32,8 +32,15 @@ Meta
 Topics
 ======
 
+*  General discussion:
+   -  Goal is to have 2.0 (nearly) done by June, focus on core features [that 
+   -  Stop pushing Issues to v2.1, there should be no issues linked to this milestone in June
+   -  Document things that will not be dealt in v2.0, so that they could be resuscitated for v3.0
+   -  Paper writing should start in summer, all issues within the scope of v2.0 will be collected and solved in v2.1
+   -  We foresee that smaller development steps will take place post v2.1, but this will happen in sprint-style by smaller groups, so the WG    can still dissolve.
+   -  How to coordinate these changes will need to be discussed.
 *  Contributor record is done. R and python test out of sync.
-*  ...
+
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
