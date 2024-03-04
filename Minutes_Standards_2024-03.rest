@@ -9,12 +9,12 @@ Agenda
 ------
 
 * General discussion: When are we "done" and what is a realistic timeline for this?
+* Discussion ``Contributor`` record (`#741`_)
+* Structure of ``Cell`` and associated objects (`#768`_)
 * Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_)
 * Update ``DataProcessing`` for v2.0? (`#313`_, `#434`_, `#453`_; Related: `#578`_)
-* Discussion ``Contributor`` record (`#741`_)
 * Structure of AIRR Docs (`#730`_, `#745`_), See pull request (`#763`_)
 * New ``Event`` record and its embedding in the Schema (`#749`_)
-* Structure of ``Cell`` and associated objects (`#768`_)
 
 
 -------
@@ -38,10 +38,17 @@ Topics
    *  Stop pushing Issues to v2.1, there should be no issues linked to this milestone in June
    *  Document things that will not be dealt in v2.0, so that they could be resuscitated for v3.0
    *  Paper writing should start in summer, all issues within the scope of v2.0 will be collected and solved in v2.1
-   *  We foresee that smaller development steps will take place post v2.1, but this will happen in sprint-style by smaller groups, so the WG    can still dissolve.
+   *  We foresee that smaller development steps will take place post v2.1, but this will happen in sprint-style by smaller groups,
+      so the WG could still dissolve at Porto.
    *  How to coordinate these changes will need to be discussed.
 
-*  `#741`_: Contributor record is done. Realized that R and python test files out of sync, will be handled `#775`_
+*  ``Contributor`` record (`#741`_): Done and merged. Realized that R and python test files out of sync, will be handled `#775`_
+*  ``Cell`` et al. (`#768`_): There is agreement that "Option #3" is what we want to go for, i.e.,
+
+   *  ``Cell`` is **not** a container
+   *  Objects are linked together via ``cell_id``
+   *  ``Cell`` is maintained as an separate object that contains cell-specific metadata that does not fit into any other object
+   *  We will keep the ``Cell``->``Receptor`` linkage (within cell) as ``Receptor`` is a global object
 
 
 .. ======================================================================
