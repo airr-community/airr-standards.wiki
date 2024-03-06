@@ -9,7 +9,7 @@ Agenda Next Call
 Minutes 2024
 ------------
 
-*  `Standards Call 2024-03-04 <Minutes_Standards_2024-03-04>`_
+*  `Standards Call 2024-03-04 <Minutes_Standards_2024‐03‐04>`_
 *  `Standards Call 2024-02 <Minutes_Standards_2024-02>`_
 *  `Standards Call 2024-01 <Minutes_Standards_2024-01>`_
 
