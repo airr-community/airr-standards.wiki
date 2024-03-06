@@ -37,7 +37,7 @@ Topics
 
    *  Goal is to have 2.0 (nearly) done by June, focus on core features
    *  Stop pushing Issues to v2.1, there should be no issues linked to this milestone in June
-   *  Document things that will not be dealt in v2.0, so that they could be resuscitated for v3.0
+   *  Document things that will not be dealt in v2.0, so that they could be resuscitated for v3.0 (eg, wiki, project, or milestone for archived issues)
    *  Paper writing should start in summer, all issues within the scope of v2.0 will be collected and solved in v2.1
    *  We foresee that smaller development steps will take place post v2.1, but this will happen in sprint-style by smaller groups,
       so the WG could still dissolve at Porto.
@@ -50,7 +50,15 @@ Topics
    *  Objects are linked together via ``cell_id``
    *  ``Cell`` is maintained as an separate object that contains cell-specific metadata that does not fit into any other object
    *  We will keep the ``Cell``->``Receptor`` linkage (within cell) as ``Receptor`` is a global object
+   *  We will rename ``CellExpression`` and ``CellReactivity`` to ``Expression`` and ``Reactivity``
 
+*  ``Event`` object will be pushed to post v2.0, but we will come up with a plan to address it.
+
+*  We will close `#763`_ and annotate the appropriate issues/PRs with the Documentation project.
+
+*  Lineage schema PR will be made with unit test data. `#333`_ will be closed.
+
+*  Manifest object will be revisited on a later call.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
