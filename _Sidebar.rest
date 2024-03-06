@@ -4,7 +4,7 @@ Contents
 Agenda Next Call
 ----------------
 
-*  `Standards Call 2024-03-25 <Minutes_Standards_2024-03-25>`_
+*  `Standards Call 2024-03-25 <Minutes_Standards_2024‐03‐25>`_
 
 Minutes 2024
 ------------
