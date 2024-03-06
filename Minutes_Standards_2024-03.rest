@@ -58,7 +58,9 @@ Topics
 
 *  Lineage schema PR will be made with unit test data. `#333`_ will be closed.
 
-*  Manifest object will be revisited on a later call.
+*  ``Manifest`` object will be revisited on a later call.
+
+*  ``DataProcessing`` redesign will not make it into v2.0.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
