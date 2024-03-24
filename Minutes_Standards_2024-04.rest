@@ -1,8 +1,8 @@
-.. _standards-call-2024-03-25:
+.. _standards-call-2024-04:
 
-=========================
-Standards Call 2024-03-25
-=========================
+======================
+Standards Call 2024-04
+======================
 
 ------
 Agenda
@@ -20,7 +20,7 @@ Minutes
 Meta
 ====
 
-*  Date: Mon, 2024-03-25 19:00 UTC
+*  Date: Mon, 2024-03-25 18:00 UTC
 *  Present: ...
 *  Regrets: ...
 
