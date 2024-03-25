@@ -10,7 +10,7 @@ Agenda
 
 * Structure of ``Cell`` and associated objects (`#768`_)
 * Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_; PR: `#778`_)
-* Manifest schema (`#548`_).
+* Manifest schema (`#548`_)
 
 
 -------
@@ -21,14 +21,14 @@ Meta
 ====
 
 *  Date: Mon, 2024-03-25 18:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Brian, Chaim, Christian, Jason
+*  Regrets: Ulrik
 
 
 Topics
 ======
 
-*  ...
+*  (`#548`_):
 *  ...
 
 .. ======================================================================
