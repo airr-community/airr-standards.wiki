@@ -9,7 +9,7 @@ Agenda
 ------
 
 * Structure of ``Cell`` and associated objects (`#768`_)
-* Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_)
+* Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_; PR: `#778`_)
 * Manifest schema (`#548`_).
 
 
@@ -46,6 +46,7 @@ Topics
 .. _`#749`: https://github.com/airr-community/airr-standards/issues/749
 .. _`#317`: https://github.com/airr-community/airr-standards/issues/317
 .. _`#769`: https://github.com/airr-community/airr-standards/issues/769
+.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
 .. _`#578`: https://github.com/airr-community/airr-standards/issues/578
 .. _`#768`: https://github.com/airr-community/airr-standards/issues/768
 .. _`#763`: https://github.com/airr-community/airr-standards/pull/763
