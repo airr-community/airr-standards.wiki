@@ -1,0 +1,37 @@
+.. _standards-call-2024-05:
+
+======================
+Standards Call 2024-05
+======================
+
+------
+Agenda
+------
+
+*  How to capture antigen/epitope reactivity to AIRR objects
+   (Rearrangement/Cell) (`#781`_)
+
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2024-04-08 18:00 UTC
+*  Present: ...
+*  Regrets: Chaim
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#781`: https://github.com/airr-community/airr-standards/issues/781

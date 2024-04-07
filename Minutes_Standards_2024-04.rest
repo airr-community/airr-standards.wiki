@@ -8,9 +8,9 @@ Standards Call 2024-04
 Agenda
 ------
 
-* Structure of ``Cell`` and associated objects (`#768`_)
-* Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_; PR: `#778`_)
-* Manifest schema (`#548`_)
+*  Structure of ``Cell`` and associated objects (`#768`_)
+*  Lineage schema (Background: `#378`_, `#333`_, `#317`_; Proposal: `#769`_; PR: `#778`_)
+*  Manifest schema (`#548`_)
 
 
 -------
@@ -28,8 +28,8 @@ Meta
 Topics
 ======
 
-*  (`#548`_):
-*  ...
+*  All agenda points discussed, for results see the discussion section
+   in the respective issues
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -38,17 +38,7 @@ Topics
 .. _`#378`: https://github.com/airr-community/airr-standards/issues/378
 .. _`#333`: https://github.com/airr-community/airr-standards/issues/333
 .. _`#313`: https://github.com/airr-community/airr-standards/issues/313
-.. _`#434`: https://github.com/airr-community/airr-standards/issues/434
-.. _`#453`: https://github.com/airr-community/airr-standards/pull/453
-.. _`#741`: https://github.com/airr-community/airr-standards/pull/741
-.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
-.. _`#745`: https://github.com/airr-community/airr-standards/issues/745
-.. _`#749`: https://github.com/airr-community/airr-standards/issues/749
-.. _`#317`: https://github.com/airr-community/airr-standards/issues/317
 .. _`#769`: https://github.com/airr-community/airr-standards/issues/769
 .. _`#778`: https://github.com/airr-community/airr-standards/pull/778
-.. _`#578`: https://github.com/airr-community/airr-standards/issues/578
 .. _`#768`: https://github.com/airr-community/airr-standards/issues/768
-.. _`#763`: https://github.com/airr-community/airr-standards/pull/763
-.. _`#775`: https://github.com/airr-community/airr-standards/issues/775
 .. _`#548`: https://github.com/airr-community/airr-standards/pull/548
