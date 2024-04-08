@@ -10,6 +10,7 @@ Agenda
 
 *  How to capture antigen/epitope reactivity to AIRR objects
    (Rearrangement/Cell) (`#781`_)
+*  Control of ``null`` validation in python API (`#750`_)
 
 
 -------
@@ -35,3 +36,4 @@ Topics
 .. ======================================================================
 
 .. _`#781`: https://github.com/airr-community/airr-standards/issues/781
+.. _`#750`: https://github.com/airr-community/airr-standards/pull/750
