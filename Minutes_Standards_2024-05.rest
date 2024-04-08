@@ -28,8 +28,11 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
+*  `#781`_: Discussed various options. Came up with an approach to test 
+   with a PR, described in the issue.
+*  `#750`_: Check whether this can be merged. If so, merge.
+*  Priority for next call should be what we present for the WG and 
+   direction at the meeting.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
