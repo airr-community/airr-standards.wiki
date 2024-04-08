@@ -32,7 +32,7 @@ Topics
    with a PR, described in the issue.
 *  `#750`_: Check whether this can be merged. If so, merge.
 *  Priority for next call should be what we present for the WG and 
-   direction at the meeting.
+   the future of the WG at the upcoming AIRR-C meeting.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
