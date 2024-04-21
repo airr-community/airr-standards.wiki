@@ -1,0 +1,40 @@
+.. _standards-call-2024-06:
+
+======================
+Standards Call 2024-06
+======================
+
+------
+Agenda
+------
+
+*  Preparations for AIRR Community Meeting VII
+
+   *  How to continue with Standards? Potential Co-Leads?
+   *  Reporting in general, WG poster in specific. Also: Who will present?
+   *  Do we want to host a "Hot Topics" round table?
+
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2024-04-22 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#781`: https://github.com/airr-community/airr-standards/issues/781
