@@ -14,6 +14,13 @@ Agenda
    *  Reporting in general, WG poster in specific. Also: Who will present?
    *  Do we want to host a "Hot Topics" round table?
 
+* v1.5.1 patch release
+   
+   *  Minor fix to Info object. Is everyone okay with making this release?
+   *  Are we okay with a GitHub schema release (no python/R releases)?
+   *  We have somehow added non-release tags into the repo likely accidental
+      with PR merges (1.5.1, v1.4.2, and v1.4.1-beta). Can we remove these?
+
 
 -------
 Minutes
