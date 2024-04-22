@@ -21,6 +21,7 @@ Agenda
    *  We have somehow added non-release tags into the repo likely accidental
       with PR merges (1.5.1, v1.4.2, and v1.4.1-beta). Can we remove these?
 
+* `#784`_: Reactivity/Rearrangement changes
 
 -------
 Minutes
@@ -45,3 +46,5 @@ Topics
 .. ======================================================================
 
 .. _`#783`: https://github.com/airr-community/airr-standards/issues/783
+.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+
