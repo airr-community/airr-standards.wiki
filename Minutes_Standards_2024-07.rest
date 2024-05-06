@@ -15,7 +15,7 @@ Agenda
    *  Reporting in general, WG poster in specific.
 
 * `#784`_: Reactivity/Rearrangement changes
-* `#783`_: Finalize v1.5.1 (v1.6.0?) release
+* `#783`_: Should the v1.5.1 release be v1.6.0 instead (due to addition of js package)?
 
 -------
 Minutes
