@@ -1,0 +1,42 @@
+.. _standards-call-2024-07:
+
+======================
+Standards Call 2024-07
+======================
+
+------
+Agenda
+------
+
+*  Preparations for AIRR Community Meeting VII
+
+   *  Future structure
+   *  Co-Leads, anyone?
+   *  Reporting in general, WG poster in specific.
+
+* `#784`_: Reactivity/Rearrangement changes
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2024-05-06 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+
