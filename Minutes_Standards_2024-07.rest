@@ -15,6 +15,7 @@ Agenda
    *  Reporting in general, WG poster in specific.
 
 * `#784`_: Reactivity/Rearrangement changes
+* `#783_`: Finalize v1.5.1 (v1.6.0?) release
 
 -------
 Minutes
@@ -39,4 +40,4 @@ Topics
 .. ======================================================================
 
 .. _`#784`: https://github.com/airr-community/airr-standards/pull/784
-
+.. _`#783`: https://github.com/airr-community/airr-standards/issues/783
