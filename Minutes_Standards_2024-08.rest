@@ -1,0 +1,41 @@
+.. _standards-call-2024-08:
+
+======================
+Standards Call 2024-08
+======================
+
+------
+Agenda
+------
+
+*  Preparations for AIRR Community Meeting VII
+
+   *  WG poster
+   *  Slide decks (highlights, future plans)
+
+*  `#784`_: Reactivity/Rearrangement changes
+*  How to handle FAIR Data Objects within the AIRR Standards?
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Wed, 2024-05-23 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
