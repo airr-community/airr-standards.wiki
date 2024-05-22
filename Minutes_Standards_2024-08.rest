@@ -15,6 +15,8 @@ Agenda
    *  Topics for AIRR Barcamp on Day 1 of AIRR-C VII
 
 *  `#784`_: Reactivity/Rearrangement changes
+*  `#778`_: Clone schema changes
+*  `#773`_: RepertoireGroup changes
 *  How to handle FAIR Data Objects within the AIRR Standards?
 
 -------
@@ -40,3 +42,5 @@ Topics
 .. ======================================================================
 
 .. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
+.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
