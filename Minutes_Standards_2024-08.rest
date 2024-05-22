@@ -12,7 +12,7 @@ Agenda
 
    *  WG poster
    *  Slide decks (highlights, future plans)
-   *  With which other WGs/SCs do we want to meet on Day 1 in Porto?
+   *  Topics for AIRR Barcamp on Day 1 of AIRR-C VII
 
 *  `#784`_: Reactivity/Rearrangement changes
 *  How to handle FAIR Data Objects within the AIRR Standards?
