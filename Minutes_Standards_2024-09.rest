@@ -38,7 +38,7 @@ Topics
     * Common Repository WG / Brian
 
       * Most common question: How do I share data?
-      * Answer: It's (unfortunately not that easy):
+      * Answer: It's (unfortunately) not that easy:
      
         * Running an own repository is the preferred way, but a big hurdle for people who do not want to maintain infrastructure
         * iReceptor public archive does not support direct user uploads. This is mainly due to limited capacity for curation, but also due to the fact that long-term availability cannot be guaranteed.
