@@ -1,0 +1,38 @@
+.. _standards-call-2024-09:
+
+======================
+Standards Call 2024-09
+======================
+
+------
+Agenda
+------
+
+*  Debriefing from AIRR Community Meeting VII
+
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2024-06-10 18:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+
+Topics
+======
+
+*  ...
+*  ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
+.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
