@@ -8,8 +8,8 @@ Standards Call 2024-10
 Agenda
 ------
 
-*  Topic A
-*  Topic B
+*  Documentation updates
+*  Plan for finalizing PRs
 
 
 -------
