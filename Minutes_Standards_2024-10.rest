@@ -8,7 +8,7 @@ Standards Call 2024-10
 Agenda
 ------
 
-*  Documentation updates
+*  Documentation updates: `#730`_, `#794`_, `#795`_
 *  Plan for finalizing PRs
 
 
@@ -34,6 +34,6 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
-.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
-.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
+.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#794`: https://github.com/airr-community/airr-standards/issues/794
+.. _`#795`: https://github.com/airr-community/airr-standards/issues/795
