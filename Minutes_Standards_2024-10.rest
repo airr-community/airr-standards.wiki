@@ -27,8 +27,8 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
+*  Notes on documentation issues are in the notes.
+*  We'll plan to review PRs at the next meeting.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
