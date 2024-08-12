@@ -19,15 +19,16 @@ Meta
 ====
 
 *  Date: Mon, 2024-08-12 18:00 UTC
-*  Present: ...
+*  Present: Jason, Chaim, Brian, Gisela, Felix
 *  Regrets: Ulrik
 
 
 Topics
 ======
 
-*  ...
-*  ...
+*  Reviewed all PRs. Notes are in the PR comments.
+*  Run through open v2.0 issues before next meeting 
+   and assign them to projects.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
