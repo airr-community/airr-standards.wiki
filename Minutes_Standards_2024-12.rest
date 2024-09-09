@@ -30,8 +30,8 @@ Meta
 Topics
 ======
 
-*  ...
-*  ...
+*  We through ~half the issues.
+*  Notes are in the corresponding issues.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
