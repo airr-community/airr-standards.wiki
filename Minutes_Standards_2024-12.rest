@@ -9,6 +9,7 @@ Agenda
 ------
 
 *  Review issues and plan completion.
+*  What are our major workstreams to complete v2?
 *  `#790`_ Merge ``TimePoint`` and ``TimeQuantity``?
 *  `#789`_ Consistency of required elements Germline objects.
 *  `#785`_ Docs site error.
