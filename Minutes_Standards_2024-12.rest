@@ -9,7 +9,7 @@ Agenda
 ------
 
 *  Review issues and plan completion
-*  `#790`_ Merge `TimePoint` and `TimeQuantity`?
+*  `#790`_ Merge ``TimePoint`` and ``TimeQuantity``?
 
 
 -------
