@@ -10,6 +10,7 @@ Agenda
 
 *  Review issues and plan completion
 *  `#790`_ Merge ``TimePoint`` and ``TimeQuantity``?
+*  `#789`_ Consistency of required elements Germline objects
 
 
 -------
@@ -35,5 +36,5 @@ Topics
 .. ======================================================================
 
 .. _`#790`: https://github.com/airr-community/airr-standards/issues/790
-.. _`#794`: https://github.com/airr-community/airr-standards/issues/794
+.. _`#789`: https://github.com/airr-community/airr-standards/issues/789
 .. _`#795`: https://github.com/airr-community/airr-standards/issues/795
