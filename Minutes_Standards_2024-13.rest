@@ -29,8 +29,11 @@ Meta
 Topics
 ======
 
-*  Reach out to GEO about guidance for AIRR standards. E.g., https://www.ncbi.nlm.nih.gov/geo/info/seq.html#singlecell
 *  `#784`_: Update and merge. Notes in PR.
+*  Reach out to GEO about guidance for AIRR standards. E.g., https://www.ncbi.nlm.nih.gov/geo/info/seq.html#singlecell
+*  Is there an easy way to generate a Repertoire JSON from Excel (eg, template function, read as TSV -> write as JSON, etc)? Should we have a tool to do this?
+*  Documentation issues: Notes are in individual issues, but we didn't get through them all. We will continue next time.
+
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
