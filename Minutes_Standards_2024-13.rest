@@ -29,7 +29,8 @@ Meta
 Topics
 ======
 
-* `#784`_: Update and merge. Notes in PR.
+*  Reach out to GEO about guidance for AIRR standards. E.g., https://www.ncbi.nlm.nih.gov/geo/info/seq.html#singlecell
+*  `#784`_: Update and merge. Notes in PR.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
