@@ -10,7 +10,7 @@ Agenda
 
 *  `#785`_ Docs site error.
 *  `#784`_ Reactivity pull request
-*  ...
+*  Documentation updates: `#796`_, `#803`_, `#804`_, `#804`_, `#806`_,
 
 
 -------
@@ -34,7 +34,10 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#790`: https://github.com/airr-community/airr-standards/issues/790
-.. _`#789`: https://github.com/airr-community/airr-standards/issues/789
+.. _`#803`: https://github.com/airr-community/airr-standards/issues/803
+.. _`#804`: https://github.com/airr-community/airr-standards/issues/804
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
+.. _`#806`: https://github.com/airr-community/airr-standards/issues/806
 .. _`#785`: https://github.com/airr-community/airr-standards/issues/785
 .. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+.. _`#796`: https://github.com/airr-community/airr-standards/pull/796
