@@ -22,14 +22,14 @@ Meta
 ====
 
 *  Date: Mon, 2024-10-07 18:00 UTC
-*  Present: Jason, Ulrik, Christian, Brian, Gisela
+*  Present: Jason, Ulrik, Christian, Brian, Gisela, Chaim
 *  Regrets: 
 
 
 Topics
 ======
 
-*  ...
+* `#784`_: Update and merge. Notes in PR.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
