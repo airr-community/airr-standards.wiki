@@ -28,6 +28,7 @@ Topics
 ======
 
 * `#784`_: Merge after adding BCR/TCR urls.
+* `#802`_: Think a bit more on this and decide if we want to do it.
 * Updated status on all documentation issues. Notes are in issues.
 
 
