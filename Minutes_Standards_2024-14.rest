@@ -27,7 +27,7 @@ Meta
 Topics
 ======
 
-*  ...
+*  AIRR-C interoperability example (`#802`_): answer from developers, that CEDAR itself is very much in use but they deprecated the submission pipeline for AIRR files several years ago because it had not been used for quite a while. They could likely reactivate it without too much effort (unless NCBI APIs have changed in the meantime) if you have users that would like to submit using it.
 
 
 .. ======================================================================
