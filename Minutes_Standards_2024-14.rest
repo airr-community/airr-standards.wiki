@@ -10,7 +10,7 @@ Agenda
 
 *  Documentation updates: `#796`_, `#803`_, `#804`_, `#805`_, `#806`_, 
    `#730`_, `#745`_, `#794`_, `#795`_, `#802`_.
-
+*  Reactivity merge: `#784`_ - ready to merge - Christian any comments on IEDB CURIE/provider comment
 
 -------
 Minutes
