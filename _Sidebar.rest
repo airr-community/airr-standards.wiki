@@ -5,12 +5,12 @@ Agenda Next Call
 ----------------
 
 *  `Standards Call 2025-01 <Minutes_Standards_2025-01>`_
-*  `Standards Call 2024-14 <Minutes_Standards_2024-14>`_
 
 
 Minutes 2024
 ------------
 
+*  `Standards Call 2024-14 <Minutes_Standards_2024-14>`_
 *  `Standards Call 2024-13 <Minutes_Standards_2024-13>`_
 *  `Standards Call 2024-12 <Minutes_Standards_2024-12>`_
 *  `Standards Call 2024-11 <Minutes_Standards_2024-11>`_
