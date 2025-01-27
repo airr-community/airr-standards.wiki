@@ -21,15 +21,15 @@ Meta
 ====
 
 *  Date: Mon, 2025-01-27 19:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Jason, Brian, Christian, Ulrik
+*  Regrets: 
 
 
 Topics
 ======
 
-* ...
-* ...
+* Send out a poll for new day/time options for the call. Either earlier or later that current preferred. Perhaps fix the day in the month (instead of every 4 weeks).
+* Note on other topics in the GitHub issues/PRs.
 
 
 
