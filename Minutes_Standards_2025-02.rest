@@ -20,16 +20,14 @@ Meta
 ====
 
 *  Date: Mon, 2025-03-13 16:00 UTC
-*  Present: ...
-*  Regrets: ...
-
+*  Present: Jason, Ulrik, Brian, Chaim
+*  Regrets: Christian
 
 Topics
 ======
 
 * ...
 * ...
-
 
 
 .. ======================================================================
