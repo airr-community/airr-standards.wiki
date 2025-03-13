@@ -8,9 +8,12 @@ Standards Call 2025-02
 Agenda
 ------
 
-* `#800`_: Changes for capturing healthy controls
+* `#800`_: Changes for capturing healthy controls.
 * `#814`_: Updates to v1.5 related to AKC - mostly minor cleanup?
 * `#815`_: Updated to v2.0 related to AKC (e.g. `#813`_)- mostly minor cleanup?
+* Status of Clone updates.
+* Status of RepertoireGroup updates.
+* Status of documentation overhaul.
 
 -------
 Minutes
@@ -26,9 +29,11 @@ Meta
 Topics
 ======
 
-* ...
-* ...
-
+* `#800`_: We may be able to just skip this / move it to post-2.0
+* `#814`_, `#815_`: Jason/Christian/etc to review/comment.
+* Clone status - Near completion. Mostly just documentation.
+* RepertoireGroup status - Need to resolve filtering schema.
+* Documentation - No recent changes.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
