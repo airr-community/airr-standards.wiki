@@ -30,7 +30,7 @@ Topics
 ======
 
 * `#800`_: We may be able to just skip this / move it to post-2.0
-* `#814`_, `#815_`: Jason/Christian/etc to review/comment.
+* `#814`_, `#815`_: Jason/Christian/etc to review/comment.
 * Clone status - Near completion. Mostly just documentation.
 * RepertoireGroup status - Need to resolve filtering schema.
 * Documentation - No recent changes.
