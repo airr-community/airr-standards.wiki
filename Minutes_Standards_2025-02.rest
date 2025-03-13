@@ -8,8 +8,6 @@ Standards Call 2025-02
 Agenda
 ------
 
-* Can we move the calls to another day/time?
-* `#802`_: Think a bit more on this and decide if we want to do it.
 * `#800`_: Changes for capturing healthy controls
 * `#814`_: Updates to v1.5 related to AKC - mostly minor cleanup?
 * `#815`_: Updated to v2.0 related to AKC (e.g. `#813`_)- mostly minor cleanup?
