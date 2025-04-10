@@ -1,0 +1,50 @@
+.. _standards-call-2025-03:
+
+======================
+Standards Call 2025-03
+======================
+
+------
+Agenda
+------
+
+* ...
+* ...
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Mon, 2025-04-10 16:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+* ...
+* ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#745`: https://github.com/airr-community/airr-standards/issues/745
+.. _`#794`: https://github.com/airr-community/airr-standards/issues/794
+.. _`#795`: https://github.com/airr-community/airr-standards/issues/795
+.. _`#802`: https://github.com/airr-community/airr-standards/issues/802
+.. _`#803`: https://github.com/airr-community/airr-standards/issues/803
+.. _`#804`: https://github.com/airr-community/airr-standards/issues/804
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
+.. _`#806`: https://github.com/airr-community/airr-standards/issues/806
+.. _`#785`: https://github.com/airr-community/airr-standards/issues/785
+.. _`#813`: https://github.com/airr-community/airr-standards/issues/813
+.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
+.. _`#796`: https://github.com/airr-community/airr-standards/pull/796
+.. _`#800`: https://github.com/airr-community/airr-standards/pull/800
+.. _`#814`: https://github.com/airr-community/airr-standards/pull/814
+.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
