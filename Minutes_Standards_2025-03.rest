@@ -10,6 +10,8 @@ Agenda
 
 * #727
 * #813, #814, #815
+* #805
+* #800
 
 -------
 Minutes
@@ -27,6 +29,8 @@ Topics
 
 * Jason to address #727.
 * Update #815 with time changes. Resolve outstanding items in #813.
+* #805 - Drop support for this.
+* #800
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
