@@ -8,10 +8,10 @@ Standards Call 2025-03
 Agenda
 ------
 
-* #727
-* #813, #814, #815
-* #805
-* #800
+* `#727`_ fix.
+* `#813`_, `#814`_, `#815`_ - Can we close these out?
+* `#805`_ - Drop?
+* `#800`_ - Skip or no?
 
 -------
 Minutes
@@ -27,28 +27,17 @@ Meta
 Topics
 ======
 
-* Jason to address #727.
-* Update #815 with time changes. Resolve outstanding items in #813.
-* #805 - Drop support for this.
-* #800 - Skip for now.
+* Jason to address `#727`_.
+* Update `#815`_ with time changes. Resolve outstanding items in `#813`_. Try to skip `#814`_
+* `#805`_ - Drop support for this.
+* `#800`_ - Skip for now.
 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
-.. _`#745`: https://github.com/airr-community/airr-standards/issues/745
-.. _`#794`: https://github.com/airr-community/airr-standards/issues/794
-.. _`#795`: https://github.com/airr-community/airr-standards/issues/795
-.. _`#802`: https://github.com/airr-community/airr-standards/issues/802
-.. _`#803`: https://github.com/airr-community/airr-standards/issues/803
-.. _`#804`: https://github.com/airr-community/airr-standards/issues/804
-.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
-.. _`#806`: https://github.com/airr-community/airr-standards/issues/806
-.. _`#785`: https://github.com/airr-community/airr-standards/issues/785
-.. _`#813`: https://github.com/airr-community/airr-standards/issues/813
-.. _`#784`: https://github.com/airr-community/airr-standards/pull/784
-.. _`#796`: https://github.com/airr-community/airr-standards/pull/796
+.. _`#727`: https://github.com/airr-community/airr-standards/issues/727
 .. _`#800`: https://github.com/airr-community/airr-standards/pull/800
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
 .. _`#814`: https://github.com/airr-community/airr-standards/pull/814
 .. _`#815`: https://github.com/airr-community/airr-standards/pull/815
