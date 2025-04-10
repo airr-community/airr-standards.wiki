@@ -8,7 +8,7 @@ Standards Call 2025-03
 Agenda
 ------
 
-* ...
+* #727
 * ...
 
 -------
@@ -19,8 +19,8 @@ Meta
 ====
 
 *  Date: Thurs, 2025-04-10 16:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Christian, Jason, Ulrik, Brian, Chaim, Felix
+*  Regrets: 
 
 Topics
 ======
