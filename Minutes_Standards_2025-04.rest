@@ -1,0 +1,39 @@
+.. _standards-call-2025-04:
+
+======================
+Standards Call 2025-04
+======================
+
+------
+Agenda
+------
+
+* Can we wrap up `#814`_ and `#815`?
+* Prep for AIRR-C meeting on May 21
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-05-07 16:00 UTC
+*  Present: ...
+*  Regrets: 
+
+Topics
+======
+
+* ...
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#727`: https://github.com/airr-community/airr-standards/issues/727
+.. _`#800`: https://github.com/airr-community/airr-standards/pull/800
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
+.. _`#813`: https://github.com/airr-community/airr-standards/issues/813
+.. _`#814`: https://github.com/airr-community/airr-standards/pull/814
+.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
