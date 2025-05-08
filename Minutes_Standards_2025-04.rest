@@ -18,8 +18,8 @@ Minutes
 Meta
 ====
 
-*  Date: Thurs, 2025-05-07 16:00 UTC
-*  Present: ...
+*  Date: Thurs, 2025-05-08 16:00 UTC
+*  Present: Brian, Chaim, Christian, Jason
 *  Regrets: Ulrik
 
 Topics
