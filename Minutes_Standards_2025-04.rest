@@ -8,7 +8,7 @@ Standards Call 2025-04
 Agenda
 ------
 
-* Can we wrap up `#814`_ and `#815`?
+* Can we wrap up `#814`_ and `#815`_?
 * Prep for AIRR-C meeting on May 21
 
 -------
