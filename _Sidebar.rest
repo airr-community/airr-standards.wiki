@@ -4,12 +4,13 @@ Contents
 Agenda Next Call
 ----------------
 
-*  `Standards Call 2025-04 <Minutes_Standards_2025-04>`_
+*  `Standards Call 2025-05 <Minutes_Standards_2025-05>`_
 
 
 Minutes 2025
 ------------
 
+*  `Standards Call 2025-04 <Minutes_Standards_2025-04>`_
 *  `Standards Call 2025-03 <Minutes_Standards_2025-03>`_
 *  `Standards Call 2025-02 <Minutes_Standards_2025-02>`_
 *  `Standards Call 2025-01 <Minutes_Standards_2025-01>`_
