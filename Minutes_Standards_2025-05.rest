@@ -10,6 +10,7 @@ Agenda
 
 * Any post AIRR-C meeting business
 * Merge in `#818`_?
+* Check through outstanding AIRR 2.0 issues/PRs
 
 -------
 Minutes
@@ -25,7 +26,8 @@ Meta
 Topics
 ======
 
-*  ...
+* Good to merge `#818`_ after edits
+* Went through all open AIRR 2.0 milestone issues except documentation and assigned or closed them.
 
 
 .. ======================================================================
