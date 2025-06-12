@@ -1,0 +1,44 @@
+.. _standards-call-2025-05:
+
+======================
+Standards Call 2025-05
+======================
+
+------
+Agenda
+------
+
+* Any post AIRR-C meeting business
+* Merge in `#818`_?
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-06-12 16:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+*  ...
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#818`: https://github.com/airr-community/airr-standards/pull/818
+.. _`#727`: https://github.com/airr-community/airr-standards/issues/727
+.. _`#789`: https://github.com/airr-community/airr-standards/pull/789
+.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
+.. _`#800`: https://github.com/airr-community/airr-standards/pull/800
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
+.. _`#813`: https://github.com/airr-community/airr-standards/issues/813
+.. _`#814`: https://github.com/airr-community/airr-standards/pull/814
+.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
+.. _`#817`: https://github.com/airr-community/airr-standards/pull/817
