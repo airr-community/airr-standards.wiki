@@ -1,0 +1,51 @@
+.. _standards-call-2025-06:
+
+======================
+Standards Call 2025-06
+======================
+
+------
+Agenda
+------
+
+* v1.6.0 is done; `#814`_ is closed.
+* Merge in `#820`_?
+* Merge in `#770`_?
+* `#778`_ status.
+* `#773`_ status.
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-07-10 16:00 UTC
+*  Present: ...
+*  Regrets: Gisela
+
+Topics
+======
+
+* ...
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#820`: https://github.com/airr-community/airr-standards/pull/820
+.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
+.. _`#814`: https://github.com/airr-community/airr-standards/pull/814
+.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
+.. _`#770`: https://github.com/airr-community/airr-standards/pull/770
+
+.. _`#727`: https://github.com/airr-community/airr-standards/issues/727
+.. _`#789`: https://github.com/airr-community/airr-standards/pull/789
+
+.. _`#800`: https://github.com/airr-community/airr-standards/pull/800
+.. _`#805`: https://github.com/airr-community/airr-standards/issues/805
+.. _`#813`: https://github.com/airr-community/airr-standards/issues/813
+.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
+.. _`#817`: https://github.com/airr-community/airr-standards/pull/817
