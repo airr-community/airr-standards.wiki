@@ -13,6 +13,7 @@ Agenda
 * Merge in `#770`_?
 * `#778`_ status.
 * `#773`_ status.
+* `#819`_: Should we do this?
 
 -------
 Minutes
@@ -40,3 +41,4 @@ Topics
 .. _`#814`: https://github.com/airr-community/airr-standards/pull/814
 .. _`#773`: https://github.com/airr-community/airr-standards/pull/773
 .. _`#770`: https://github.com/airr-community/airr-standards/pull/770
+.. _`#819`: https://github.com/airr-community/airr-standards/issues/819
