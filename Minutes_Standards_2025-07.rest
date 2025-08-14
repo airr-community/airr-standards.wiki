@@ -30,8 +30,7 @@ Topics
 * `#585`_: Discussed example data. PR with a fix is incoming.
 * `#817`_: Will ping the germline team to review so we can merge.
 * `#836`_: Merged.
-* `#829`_: This is the master issue for a number of documentation sub-issues. 
-   We went through some of these - notes are within issues.
+* `#829`_: This is the master issue for a number of documentation sub-issues. We went through some of these - notes are within issues.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
