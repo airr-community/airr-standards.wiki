@@ -29,7 +29,9 @@ Meta
 Topics
 ======
 
-* ...
+* `#770`_ was merged.
+* `#820`_ is good to merge after review.
+* Notes for `#778`_, `#773`_ and `#819`_ are in the issues.
 
 
 .. ======================================================================
