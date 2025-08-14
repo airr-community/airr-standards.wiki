@@ -1,0 +1,40 @@
+.. _standards-call-2025-07:
+
+======================
+Standards Call 2025-07
+======================
+
+------
+Agenda
+------
+
+* `#778`_ status.
+* `#773`_ status.
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-08-14 16:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+* ...
+
+
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#820`: https://github.com/airr-community/airr-standards/pull/820
+.. _`#778`: https://github.com/airr-community/airr-standards/pull/778
+.. _`#814`: https://github.com/airr-community/airr-standards/pull/814
+.. _`#773`: https://github.com/airr-community/airr-standards/pull/773
+.. _`#770`: https://github.com/airr-community/airr-standards/pull/770
+.. _`#819`: https://github.com/airr-community/airr-standards/issues/819
