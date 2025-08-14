@@ -8,8 +8,8 @@ Standards Call 2025-07
 Agenda
 ------
 
-* `#778`_ status.
-* `#773`_ status.
+* `#778`_: Clone update status.
+* `#773`_: RepertoireGroup status.
 
 -------
 Minutes
@@ -25,9 +25,14 @@ Meta
 Topics
 ======
 
-* ...
-
-
+* `#778`_: Nearly done. Notes are in the PR.
+* `#773`_: Merged.
+* `#585`_: Discussed example data. PR with a fix is incoming.
+* `#817`_: Will ping the germline team to review so we can merge.
+* `#836`_: Merged.
+* `#829`_: This is the master issue for a number of documentation sub-issues. 
+   We went through some of these - notes are within issues.
+ 
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
@@ -37,4 +42,7 @@ Topics
 .. _`#814`: https://github.com/airr-community/airr-standards/pull/814
 .. _`#773`: https://github.com/airr-community/airr-standards/pull/773
 .. _`#770`: https://github.com/airr-community/airr-standards/pull/770
+.. _`#836`: https://github.com/airr-community/airr-standards/pull/836
 .. _`#819`: https://github.com/airr-community/airr-standards/issues/819
+.. _`#585`: https://github.com/airr-community/airr-standards/issues/819
+.. _`#829`: https://github.com/airr-community/airr-standards/issues/819
