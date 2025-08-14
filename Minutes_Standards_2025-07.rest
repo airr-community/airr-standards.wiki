@@ -37,6 +37,7 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
+.. _`#817`: https://github.com/airr-community/airr-standards/pull/817
 .. _`#820`: https://github.com/airr-community/airr-standards/pull/820
 .. _`#778`: https://github.com/airr-community/airr-standards/pull/778
 .. _`#814`: https://github.com/airr-community/airr-standards/pull/814
