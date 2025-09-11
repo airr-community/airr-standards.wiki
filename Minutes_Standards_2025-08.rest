@@ -44,5 +44,5 @@ Topics
 .. _`#839`: https://github.com/airr-community/airr-standards/pull/839
 .. _`#840`: https://github.com/airr-community/airr-standards/pull/840
 .. _`#819`: https://github.com/airr-community/airr-standards/issues/819
-.. _`#585`: https://github.com/airr-community/airr-standards/issues/819
-.. _`#829`: https://github.com/airr-community/airr-standards/issues/819
+.. _`#585`: https://github.com/airr-community/airr-standards/issues/585
+.. _`#829`: https://github.com/airr-community/airr-standards/issues/829
