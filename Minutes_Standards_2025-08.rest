@@ -9,7 +9,7 @@ Agenda
 ------
 
 * `#778`_, `#840`_: Good to go?
-* `#839_`, `#585`_: Sync test files, then ready?
+* `#839`_, `#585`_: Sync test files, then ready?
 * `#817`_: Fix tests and merge.
 * `#829`_: 
 
