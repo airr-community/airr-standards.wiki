@@ -17,7 +17,7 @@ Agenda
   * Gisela: `#839`_ should be ready if you agree with the changes.
 
 * `#817`_: Fix tests and merge.
-* `#829`_: 
+* `#829`_: More chipping away at master doc issue.
 
 -------
 Minutes
@@ -33,8 +33,9 @@ Meta
 Topics
 ======
 
-* 
-*
+* Fixed `#778`_ and `#840`_. Merged in `#778`_.
+* Fixed test sync and merged `#839`_.
+* Sync'd schema and merged `#817`_.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
