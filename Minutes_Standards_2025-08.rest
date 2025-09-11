@@ -9,9 +9,13 @@ Agenda
 ------
 
 * `#778`_, `#840`_: Good to go?
-  - Gisela: `#840`_ is not yet ready, I encountered a syntax error with the good example and I wanted to ask about this before moving forward. See comment on `#778`_ and `#840`_.
+
+  * Gisela: `#840`_ is not yet ready, I encountered a syntax error with the good example and I wanted to ask about this before moving forward. See comment on `#778`_ and `#840`_.
+
 * `#839`_, `#585`_: Sync test files, then ready?
-  - Gisela: `#839`_ should be ready if you agree with the changes.
+
+  * Gisela: `#839`_ should be ready if you agree with the changes.
+
 * `#817`_: Fix tests and merge.
 * `#829`_: 
 
