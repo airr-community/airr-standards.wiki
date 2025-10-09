@@ -20,13 +20,16 @@ Meta
 ====
 
 *  Date: Thurs, 2025-10-09 16:00 UTC
-*  Present: ...
+*  Present: Chaim, Brian, Felix, Jason
 *  Regrets: Gisela
 
 Topics
 ======
 
-* ...
+* `#846`_: Merged.
+* PR incoming for `#811`_.
+* Closed a few completed issues.
+* Last thing for v2.0 is all the documentation issues. Let's figure out how to divide it up to get it done.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -34,4 +37,5 @@ Topics
 
 .. _`#846`: https://github.com/airr-community/airr-standards/pull/846
 .. _`#845`: https://github.com/airr-community/airr-standards/issues/845
+.. _`#845`: https://github.com/airr-community/airr-standards/issues/811
 
