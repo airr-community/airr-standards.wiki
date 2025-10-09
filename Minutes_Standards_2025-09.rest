@@ -37,5 +37,5 @@ Topics
 
 .. _`#846`: https://github.com/airr-community/airr-standards/pull/846
 .. _`#845`: https://github.com/airr-community/airr-standards/issues/845
-.. _`#845`: https://github.com/airr-community/airr-standards/issues/811
+.. _`#811`: https://github.com/airr-community/airr-standards/issues/811
 
