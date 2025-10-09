@@ -1,0 +1,36 @@
+.. _standards-call-2025-09:
+
+======================
+Standards Call 2025-09
+======================
+
+------
+Agenda
+------
+
+* So much room for activities!
+* `#846`_: Good to merge?
+* `#845`_: Do we need ``sphinx.ext.linkcheck``?
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-10-09 16:00 UTC
+*  Present: ...
+*  Regrets: Gisela
+
+Topics
+======
+
+* ...
+ 
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#817`: https://github.com/airr-community/airr-standards/pull/846
+
