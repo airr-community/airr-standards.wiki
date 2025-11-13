@@ -30,6 +30,7 @@ Topics
 * Merged 849
 * 847 wait for bussec
 * `#851`_: We can wait until v2.0
+* #818: still outstanding.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
