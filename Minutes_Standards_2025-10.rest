@@ -21,13 +21,15 @@ Meta
 ====
 
 *  Date: Thurs, 2025-11-13 16:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Chaim, Ulrik, Felix, Jason
+*  Regrets: Gisela
 
 Topics
 ======
 
-* ...
+* Merged 849
+* 847 wait for bussec
+* `#851`_: We can wait until v2.0
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
