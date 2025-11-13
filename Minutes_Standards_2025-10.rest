@@ -1,0 +1,39 @@
+.. _standards-call-2025-10:
+
+======================
+Standards Call 2025-10
+======================
+
+------
+Agenda
+------
+
+* `#849`_: Documentation!
+* `#847`_: Good to merge?
+* `#851`_: Should we push v1.6.0 to PyPI and CRAN?
+* Can we assign documentation tasks?
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2025-11-13 16:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+* ...
+ 
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#849`: https://github.com/airr-community/airr-standards/pull/849
+.. _`#847`: https://github.com/airr-community/airr-standards/pull/847
+.. _`#851`: https://github.com/airr-community/airr-standards/issues/851
+
