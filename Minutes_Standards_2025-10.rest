@@ -27,10 +27,11 @@ Meta
 Topics
 ======
 
-* Merged 849
-* 847 wait for bussec
-* `#851`_: We can wait until v2.0
-* #818: still outstanding.
+* Merged `#849`_.
+* `#847`_: Wait for @bussec.
+* `#851`_: We can wait until v2.0.
+* `#818`_: Still outstanding.
+* Assigned documentation issues. Notes in issues.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -39,4 +40,5 @@ Topics
 .. _`#849`: https://github.com/airr-community/airr-standards/pull/849
 .. _`#847`: https://github.com/airr-community/airr-standards/pull/847
 .. _`#851`: https://github.com/airr-community/airr-standards/issues/851
+.. _`#818`: https://github.com/airr-community/airr-standards/issues/818
 
