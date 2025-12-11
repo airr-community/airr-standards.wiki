@@ -8,7 +8,7 @@ Standards Call 2025-11
 Agenda
 ------
 
-*  Open.
+*  Status of the clone schema.
 
 -------
 Minutes
@@ -17,14 +17,14 @@ Minutes
 Meta
 ====
 
-*  Date: Thurs, 2025-12-10 16:00 UTC
-*  Present: ...
+*  Date: Thurs, 2025-12-11 16:00 UTC
+*  Present: Jason, Ulrik, Chaim, Ken
 *  Regrets: ...
 
 Topics
 ======
 
-* ...
+* There's a new Olmstead release and potential to test the clone schema in Dowser as well.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
