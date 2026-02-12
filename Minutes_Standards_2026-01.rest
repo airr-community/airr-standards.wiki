@@ -8,7 +8,9 @@ Standards Call 2026-01
 Agenda
 ------
 
-*  `#858`_ (`#851`_, `#856`_) Release v1.6.1 (airr-py writer fix and python 3.13 writer fix).
+*  `#858`_ (`#851`_, `#856`_): Release v1.6.1 (airr-py writer fix and python 3.13 writer fix).
+* `#811`_: Do or not do?
+* `#857`_: What is the fix?
 
 -------
 Minutes
@@ -18,13 +20,17 @@ Meta
 ====
 
 *  Date: Thurs, 2026-02-12 16:00 UTC
-*  Present: ...
+*  Present: Jason, Brian, Ulrik, Felix
 *  Regrets: ...
 
 Topics
 ======
 
-* ...
+*  Swap meeting off Zoom.
+*  #857 - Notes in issue.
+*  #811 - Will address after #857 closes.
+*  We only have 2 non-documentation issues (#857, #811) for v2.0, do we want to 
+   release v2.0 without finishing the documentation? Decide by next meeting.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -32,5 +38,7 @@ Topics
 
 .. _`#851`: https://github.com/airr-community/airr-standards/issues/851
 .. _`#856`: https://github.com/airr-community/airr-standards/issues/856
+.. _`#857`: https://github.com/airr-community/airr-standards/issues/857
+.. _`#811`: https://github.com/airr-community/airr-standards/issues/811
 .. _`#858`: https://github.com/airr-community/airr-standards/pull/858
 
