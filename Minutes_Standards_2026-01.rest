@@ -8,7 +8,7 @@ Standards Call 2026-01
 Agenda
 ------
 
-*  `#851`_, `#856`_ Release v1.6.1 (airr-py writer fix and python 3.13 writer fix).
+*  `#858`_ (`#851`_, `#856`_) Release v1.6.1 (airr-py writer fix and python 3.13 writer fix).
 
 -------
 Minutes
@@ -32,4 +32,5 @@ Topics
 
 .. _`#851`: https://github.com/airr-community/airr-standards/issues/851
 .. _`#856`: https://github.com/airr-community/airr-standards/issues/856
+.. _`#858`: https://github.com/airr-community/airr-standards/pull/858
 
