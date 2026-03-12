@@ -20,14 +20,16 @@ Meta
 ====
 
 *  Date: Thurs, 2026-03-12 16:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Jason, Brian, Susanna
+*  Regrets: Ulrik, Chaim
 
 Topics
 ======
 
-*  Forgot to swap meeting off Zoom. Next time.
-*  ...
+* Forgot to swap meeting off Zoom. Next time.
+* Merged `#859`_.
+* Resolve how to handle Software WG content.
+* `#863`_: Seems like a good idea. Include in v2.0.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
