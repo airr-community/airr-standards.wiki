@@ -10,7 +10,7 @@ Agenda
 
 * Decide if we want release v2.0 without finishing the documentation.
 * `#859`_: Resolves a batch of documentation issues.
-* `#863`_: Add `class-identifier` to `x-airr` fields.
+* `#863`_: Add ``class-identifier`` to ``x-airr`` fields.
 
 -------
 Minutes
