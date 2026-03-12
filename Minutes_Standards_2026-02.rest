@@ -1,7 +1,7 @@
-.. _standards-call-2026-01:
+.. _standards-call-2026-02:
 
 ======================
-Standards Call 2026-01
+Standards Call 2026-02
 ======================
 
 ------
