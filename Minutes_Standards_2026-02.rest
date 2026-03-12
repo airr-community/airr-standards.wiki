@@ -1,0 +1,42 @@
+.. _standards-call-2026-01:
+
+======================
+Standards Call 2026-01
+======================
+
+------
+Agenda
+------
+
+* Decide if we want release v2.0 without finishing the documentation.
+* `#859`_: Resolves a batch of documentation issues.
+* `#863`_: Add `class-identifier` to `x-airr` fields.
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2026-02-12 16:00 UTC
+*  Present: Jason, Brian, Ulrik, Felix
+*  Regrets: ...
+
+Topics
+======
+
+*  Forgot to swap meeting off Zoom. Next time.
+*  ...
+ 
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#851`: https://github.com/airr-community/airr-standards/issues/851
+.. _`#856`: https://github.com/airr-community/airr-standards/issues/856
+.. _`#857`: https://github.com/airr-community/airr-standards/issues/857
+.. _`#863`: https://github.com/airr-community/airr-standards/issues/863
+.. _`#859`: https://github.com/airr-community/airr-standards/pull/859
+
+
