@@ -20,14 +20,14 @@ Meta
 ====
 
 *  Date: Thurs, 2026-04-09 16:00 UTC
-*  Present: ...
-*  Regrets: ...
+*  Present: Jason, Ulrik, Brian, Jason
+*  Regrets: Chaim
 
 Topics
 ======
 
-* ...
-* ...
+* Discussed Clone/Node schema and Dowser implementation.
+* Planning to tag v2.0 before the next meeting May 14.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
