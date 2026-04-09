@@ -1,0 +1,42 @@
+.. _standards-call-2026-03:
+
+======================
+Standards Call 2026-03
+======================
+
+------
+Agenda
+------
+
+* Discuss Clone/Node schema and Dowser output.
+* `#865`_: Finalize toctree?
+* Resolve how to handle Software WG content (likely has to wait until May call).
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2026-03-12 16:00 UTC
+*  Present: Jason, Brian, Susanna
+*  Regrets: Ulrik, Chaim
+
+Topics
+======
+
+* ...
+* ...
+ 
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#851`: https://github.com/airr-community/airr-standards/issues/851
+.. _`#856`: https://github.com/airr-community/airr-standards/issues/856
+.. _`#863`: https://github.com/airr-community/airr-standards/issues/863
+.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#865`: https://github.com/airr-community/airr-standards/pull/865
+
+
