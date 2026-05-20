@@ -1,0 +1,39 @@
+.. _standards-call-2026-04:
+
+======================
+Standards Call 2026-04
+======================
+
+------
+Agenda
+------
+
+* Are we ready to tag v2.0?
+
+-------
+Minutes
+-------
+
+Meta
+====
+
+*  Date: Thurs, 2026-05-21 16:00 UTC
+*  Present: ...
+*  Regrets: ...
+
+Topics
+======
+
+* ...
+ 
+.. ======================================================================
+.. == Unlisted Links to AIRR Standards Github issues and pull requests ==
+.. ======================================================================
+
+.. _`#851`: https://github.com/airr-community/airr-standards/issues/851
+.. _`#856`: https://github.com/airr-community/airr-standards/issues/856
+.. _`#863`: https://github.com/airr-community/airr-standards/issues/863
+.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#865`: https://github.com/airr-community/airr-standards/pull/865
+
+
