@@ -19,21 +19,25 @@ Meta
 
 *  Date: Thurs, 2026-05-21 16:00 UTC
 *  Present: Jason, Chaim, Ulrik, Scott
-*  Regrets: ...
+*  Regrets: 
 
 Topics
 ======
 
-* ...
+* Address notes in PRs `#865`_ and `#815`, the merge in.
+* Won't do `#550`_. Closed.
+* Check whether `#869`_ is as intended.
+* `#745`_ can be closed.
+* Then we're ready for v2.0!
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#851`: https://github.com/airr-community/airr-standards/issues/851
-.. _`#856`: https://github.com/airr-community/airr-standards/issues/856
-.. _`#863`: https://github.com/airr-community/airr-standards/issues/863
-.. _`#730`: https://github.com/airr-community/airr-standards/issues/730
+.. _`#745`: https://github.com/airr-community/airr-standards/issues/745
+.. _`#869`: https://github.com/airr-community/airr-standards/issues/869
 .. _`#865`: https://github.com/airr-community/airr-standards/pull/865
+.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
+.. _`#550`: https://github.com/airr-community/airr-standards/pull/550
 
 
