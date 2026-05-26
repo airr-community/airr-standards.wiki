@@ -24,7 +24,8 @@ Meta
 Topics
 ======
 
-* Address notes in PRs `#865`_ and `#815`_, the merge in.
+* Address notes in PRs `#865`_ then merge in.
+* Check that `#815`_ includes v1.6 changes, then merge in. 
 * Won't do `#550`_. Closed.
 * Check whether `#869`_ is as intended.
 * `#745`_ can be closed.
