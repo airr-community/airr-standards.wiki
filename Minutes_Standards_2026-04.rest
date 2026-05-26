@@ -30,6 +30,8 @@ Topics
 * Check whether `#869`_ is as intended.
 * `#745`_ can be closed.
 * Then we're ready for v2.0!
+* Need a poster for AIRR-C meeting. Will dig up Porto one.
+* AIRR-C update talk to include what has been achieved and future plans.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
