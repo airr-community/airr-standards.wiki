@@ -19,7 +19,7 @@ General Policies
 ================
 
 The OntoVoc team revisited the criteria for ontologies used in the AIRR
-schema that it :ref:`defined in the 11/2018 sprint <ONTO_CRIT_2018>` and
+schema that it defined in the 11/2018 sprint and
 that were expanded in the 04/2020 sprint to include the
 `OBO Foundry Principles`_.
 
