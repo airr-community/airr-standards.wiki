@@ -38,7 +38,7 @@ reasons:
 -  Well-designed ontologies will not contain duplicated entities,
    although they might appear to do so in a simple browsers (i.e. this
    is an artifact of representation). Ontologies that actually do
-   contain duplicates are excluded by :ref:`criterium 2 <ONTO_CRIT_2018_2>`.
+   contain duplicates are excluded by criterium 2.
 
 
 .. _ONTO_CRIT_2018:
