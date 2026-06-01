@@ -91,6 +91,7 @@ Minutes 2021
 *  `Standards Call 2021-03 <Minutes_Standards_2021-03>`_
 *  `Standards Call 2021-02 <Minutes_Standards_2021-02>`_
 *  `Standards Call 2021-01 <Minutes_Standards_2021-01>`_
+*  `OntoVoc Sprint Report 04-2021 <Report_OntoVoc_2021>`_
 
 
 Minutes 2020
@@ -109,6 +110,7 @@ Minutes 2020
 *  `MiniStd Call 2020-03 <Minutes_MiniStd_2020-03>`_
 *  `MiniStd Call 2020-02 <Minutes_MiniStd_2020-02>`_
 *  `MiniStd Call 2020-01 <Minutes_MiniStd_2020-01>`_
+*  `OntoVoc Sprint Report 04-2020 <Report_OntoVoc_2020>`_
 
 
 Minutes 2019
@@ -142,6 +144,7 @@ Minutes 2018
 *  `MiniStd Call 2018-03 <Minutes_MiniStd_2018-03>`_
 *  `MiniStd Call 2018-02 <Minutes_MiniStd_2018-02>`_
 *  `MiniStd Call 2018-01 <Minutes_MiniStd_2018-01>`_
+*  `OntoVoc Sprint Report 11-2018 <Report_OntoVoc_2018>`_
 
 
 Minutes 2017
