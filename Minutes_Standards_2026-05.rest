@@ -10,6 +10,10 @@ Agenda
 
 * Paper!
 * Formal nomenclature for mouse strains?
+* `#899`_, `#898`_: documentation improvements 
+* `#890`_: class identifier
+* `#894`_: chain field
+
 
 -------
 Minutes
@@ -31,10 +35,9 @@ Topics
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
 .. ======================================================================
 
-.. _`#745`: https://github.com/airr-community/airr-standards/issues/745
-.. _`#869`: https://github.com/airr-community/airr-standards/issues/869
-.. _`#865`: https://github.com/airr-community/airr-standards/pull/865
-.. _`#815`: https://github.com/airr-community/airr-standards/pull/815
-.. _`#550`: https://github.com/airr-community/airr-standards/pull/550
+.. _`#894`: https://github.com/airr-community/airr-standards/issues/#894
+.. _`#899`: https://github.com/airr-community/airr-standards/pull/899
+.. _`#898`: https://github.com/airr-community/airr-standards/pull/898
+.. _`#890`: https://github.com/airr-community/airr-standards/pull/890
 
 
