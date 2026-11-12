@@ -24,13 +24,13 @@ Meta
 ====
 
 *  Date: Thurs, 2026-11-22 18:00 UTC
-*  Present: ...
+*  Present: Jason, Chaim, Scott, Brian, Felix
 *  Regrets: Ulrik
 
 Topics
 ======
 
-* ...
+* Mouse strains: Suggest use of JAX/MGI ID (eg, MGI:2159747) for field value of existing strain field.
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
