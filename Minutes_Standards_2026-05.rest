@@ -9,6 +9,7 @@ Agenda
 ------
 
 * Paper!
+* iReceptor subscriptions
 * Formal nomenclature for mouse strains?
 * `#899`_, `#898`_: documentation improvements 
 * `#890`_: class identifier
