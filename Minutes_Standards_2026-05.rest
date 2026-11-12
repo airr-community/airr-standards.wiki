@@ -30,7 +30,11 @@ Meta
 Topics
 ======
 
+* iReceptor gateways subscriptions start Dec 15.
 * Mouse strains: Suggest use of JAX/MGI ID (eg, MGI:2159747) for field value of existing strain field.
+* `#899`_: Notes in the PR. Will make additional comments offline.
+* `#890`_, `#862`_: Do a sanity pass, but fine to merge in thereafter.
+
  
 .. ======================================================================
 .. == Unlisted Links to AIRR Standards Github issues and pull requests ==
@@ -40,5 +44,6 @@ Topics
 .. _`#899`: https://github.com/airr-community/airr-standards/pull/899
 .. _`#898`: https://github.com/airr-community/airr-standards/pull/898
 .. _`#890`: https://github.com/airr-community/airr-standards/pull/890
+.. _`#862`: https://github.com/airr-community/airr-standards/pull/862
 
 
