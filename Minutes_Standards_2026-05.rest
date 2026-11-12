@@ -34,6 +34,7 @@ Topics
 * Mouse strains: Suggest use of JAX/MGI ID (eg, MGI:2159747) for field value of existing strain field.
 * `#899`_: Notes in the PR. Will make additional comments offline.
 * `#890`_, `#862`_: Do a sanity pass, but fine to merge in thereafter.
+* For the paper, let's explore a "10 years of AIRR" paper where we combine multiple efforts.
 
  
 .. ======================================================================
